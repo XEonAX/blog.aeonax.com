@@ -73,7 +73,7 @@ Near the end of the year, one long evening I made ANXGuid - a non-unique Guid Ge
 
 Made using ChatGPT, bootstrap and javascript.
 
-[![](./images/card-guid.webp)](https://guid.aeonax.com/)
+[![](./images/card-guid.png)](https://guid.aeonax.com/)
 
 * * *
 

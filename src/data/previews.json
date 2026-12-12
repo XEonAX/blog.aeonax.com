@@ -42,7 +42,7 @@
     "title": "ANX.Guid.Generator - Generate Geek-Friendly GUIDs",
     "description": "Create recognizable GUIDs from Hex-l33t words. Use this to generate constant GUIDs when needed. Guaranteed not to be unique.",
     "domain": "guid.aeonax.com",
-    "image": "card-guid.webp"
+    "image": "card-guid.png"
   },
   "https://stonks.aeonax.com/": {
     "title": "ANXStonks",

@@ -109,6 +109,21 @@ pnpm link-card <url> --slug <post> --name <base> \
 Curated entries are kept — re-running without `--force` skips a URL that is
 already in `previews.json`.
 
+For a `*.aeonax.com` link, do not use the site's own `og:image`. Take the project
+art from the portfolio repo instead (`~/Projects/sumantvanage.com/src/images`):
+
+| URL | Image |
+| --- | --- |
+| `towerpunk.aeonax.com` | `prototypes/towerpunk.png` |
+| `rpg.aeonax.com` | `prototypes/rpg.png` |
+| `trails.aeonax.com` | `experiments/ANXTrails.png` |
+| `guid.aeonax.com` | `experiments/ANXGuid.png` |
+| `stonks.aeonax.com` | `work/anxstonks.png` |
+
+Those app sites expose whatever their build produced — a landing-page
+screenshot, or in ANXStonks' case an `og:image` on a dead port — and the
+portfolio images are the ones drawn for the purpose.
+
 `pnpm videos` fills in missing posters and rewrites bare YouTube links into that
 form, so write the plain link and run it:
 
