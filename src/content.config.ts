@@ -25,6 +25,8 @@ const posts = defineCollection({
       cover: image().optional(),
       coverAlt: z.string().optional(),
       coverCaption: z.string().optional(),
+      /** set false for list/OG-only covers that should not open the article */
+      coverInArticle: z.boolean().default(true),
       draft: z.boolean().default(false),
     }),
 });

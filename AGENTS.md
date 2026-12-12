@@ -27,6 +27,7 @@ pubDate: 2020-07-17T02:07:37+05:30
 cover: ./cover.webp                  # optional; the post header image, also og:image
 coverAlt: What the cover shows
 coverCaption: Optional caption under the header image
+coverInArticle: false                 # optional; list/OG-only cover, article opens without it
 draft: false                          # optional, defaults to false
 ---
 ```

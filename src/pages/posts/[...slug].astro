@@ -35,7 +35,7 @@ const description = post.data.description ?? post.data.subtitle ?? '';
       </p>
     </header>
 
-    {cover && (
+    {cover && post.data.coverInArticle && (
       <figure class="post-cover">
         <Image
           src={cover}
