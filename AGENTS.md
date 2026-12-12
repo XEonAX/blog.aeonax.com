@@ -40,6 +40,9 @@ draft: false                          # optional, defaults to false
 
 Rules:
 
+- `coverAlt` describes the image as it actually is. Never copy it from the
+  source's metadata — check the picture. (LinkedIn's alt on one cover was
+  Morse code for a title that was not in the image.)
 - `source` is provenance only. Record it, never render it, and never link to
   LinkedIn from the site.
 - `subtitle` is the author's words — never invent one. If a post has no

@@ -6,7 +6,7 @@ slug: anxracers-2-year-journey
 source: https://www.linkedin.com/pulse/seriously-publishing-video-game-my-2-year-journey-so-far-vanage-hc5xf/
 pubDate: 2024-01-26T19:45:00+05:30
 cover: ./hero.png
-coverAlt: A spaceship drifting through a neon ring gate
+coverAlt: "ANXRacers title art: the game logo beside a checkpoint ring with three spaceships on a purple nebula"
 ---
 
 Content Warning: Too many words, distractions, programmer art, brackets, videos, geeky terms, hyperlinks, attempts at humor.
