@@ -3,7 +3,7 @@ import { Image, getImage } from 'astro:assets';
 import { getCollection, render } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { formatDate, readingTime } from '../../lib/site';
+import { formatDate, readingTime, SITE } from '../../lib/site';
 
 export async function getStaticPaths() {
   const posts = await getCollection('posts', ({ data }) => !data.draft);
@@ -20,6 +20,8 @@ const cover = post.data.cover;
 const ogImage = cover
   ? await getImage({ src: cover, width: 1200, format: 'jpeg', quality: 82 })
   : undefined;
+const canonical = new URL(`/posts/${post.data.slug}/`, Astro.site ?? SITE.url).href;
+const personId = new URL('/#aeonax', Astro.site ?? SITE.url).href;
 const description = post.data.description ?? post.data.subtitle ?? '';
 ---
 
@@ -28,6 +30,31 @@ const description = post.data.description ?? post.data.subtitle ?? '';
   description={description}
   image={ogImage?.src}
   imageAlt={post.data.coverAlt}
+  jsonLd={{
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'BlogPosting',
+        '@id': `${canonical}#article`,
+        headline: post.data.title,
+        description: post.data.description ?? post.data.subtitle,
+        url: canonical,
+        mainEntityOfPage: canonical,
+        datePublished: post.data.pubDate.toISOString(),
+        ...(post.data.updated ? { dateModified: post.data.updated.toISOString() } : {}),
+        ...(ogImage ? { image: [new URL(ogImage.src, Astro.site ?? SITE.url).href] } : {}),
+        inLanguage: 'en',
+        author: { '@id': personId },
+      },
+      {
+        '@type': 'Person',
+        '@id': personId,
+        name: SITE.author,
+        url: new URL('/', Astro.site ?? SITE.url).href,
+        sameAs: SITE.social.map((item) => item.url),
+      },
+    ],
+  }}
   article={{ published: post.data.pubDate, modified: post.data.updated }}
 >
   <article class="post">

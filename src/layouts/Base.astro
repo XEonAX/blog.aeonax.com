@@ -11,9 +11,10 @@ interface Props {
   image?: string;
   imageAlt?: string;
   article?: { published: Date; modified?: Date };
+  jsonLd?: Record<string, unknown>;
 }
 
-const { title, description = SITE.description, image, imageAlt, article } = Astro.props;
+const { title, description = SITE.description, image, imageAlt, article, jsonLd } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? SITE.url);
 const ogImage = new URL(image ?? defaultOg.src, Astro.site ?? SITE.url).href;
 const pageTitle = Astro.url.pathname === '/' ? `${SITE.title} — ${SITE.tagline}` : `${title} — ${SITE.title}`;
@@ -62,6 +63,9 @@ const pageTitle = Astro.url.pathname === '/' ? `${SITE.title} — ${SITE.tagline
         } catch {}
       })();
     </script>
+    {jsonLd && (
+      <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />
+    )}
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>

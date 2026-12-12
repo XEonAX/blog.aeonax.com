@@ -30,6 +30,7 @@ source: https://example.com/original   # where it was first published; never ren
 description: Optional meta summary for search, RSS and the list; falls back to subtitle.
 slug: attempts-at-machine-learning   # the public URL, permanent
 pubDate: 2020-07-17T02:07:37+05:30
+updated: 2026-05-07T16:26:56+05:30       # optional; real revision date, never the build time
 cover: ./cover.webp                  # optional; the post header image, also og:image
 coverAlt: What the cover shows
 coverCaption: Optional caption under the header image
@@ -103,6 +104,16 @@ https://www.youtube.com/watch?v=9m6jbNQ7R9s
 ```
 
 A link that sits inside a sentence stays a link.
+
+## Structured data
+
+Posts emit one `BlogPosting` plus the `Person` it references; nothing else.
+That is deliberate — FAQ and HowTo rich results are retired, the sitelinks
+search box is gone, and breadcrumbs/video markup would describe things the
+page does not show. Do not add types because a blog post about schema said to.
+
+`dateModified` comes from the source's real revision date (LinkedIn's
+`dateModified` on import). Never stamp it with build time.
 
 ## Design
 
