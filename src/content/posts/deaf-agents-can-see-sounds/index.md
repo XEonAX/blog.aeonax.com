@@ -6,7 +6,7 @@ slug: deaf-agents-can-see-sounds
 source: https://www.linkedin.com/pulse/deaf-agents-can-see-sounds-sumant-vanage-712ff/
 pubDate: 2026-10-19T23:57:59+05:30
 cover: ./cover.png
-coverAlt: A robot with a crossed-out ear beside it, looking at a waveform, with a car, a speaking person and a bell nearby
+coverAlt: ".-. --- -... --- - / ...- .. ... ..- .- .-.. .. --.. . ... / ... --- ..- -. -.."
 ---
 
 While I was trying (2nd attempt after almost 5 years) to replicate a game poc from a MythicLegionDev

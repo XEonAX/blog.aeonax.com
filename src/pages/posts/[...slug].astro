@@ -24,6 +24,7 @@ const description = post.data.description ?? post.data.subtitle ?? '';
   title={post.data.title}
   description={description}
   image={cover?.src}
+  imageAlt={post.data.coverAlt}
   article={{ published: post.data.pubDate, modified: post.data.updated }}
 >
   <article class="post">
