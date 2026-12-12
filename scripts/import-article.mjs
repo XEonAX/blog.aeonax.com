@@ -52,6 +52,7 @@ if (!slug) {
   process.exit(1);
 }
 
+const canonical = pick('link[rel="canonical"]', 'href') ?? '';
 const title = (pick('h1') ?? pick('meta[property="og:title"]', 'content') ?? pick('title') ?? slug)
   .replace(/\s+/g, ' ')
   .trim();
@@ -194,8 +195,9 @@ async function embedBlock(iframe) {
       .filter((dir) => pulseSlug.startsWith(dir))
       .sort((a, b) => b.length - a.length)[0];
     if (known) return `[${label || known}](/posts/${known}/)`;
-    // not one of ours: keep it as a link rather than dropping the reference
-    return label ? `[${label}](${pulse})` : pulse;
+    // an article we have not ported: drop the card rather than linking to LinkedIn
+    console.warn(`dropped LinkedIn article embed: ${pulse}`);
+    return null;
   }
   if (youtube) {
     const url = `https://www.youtube.com/watch?v=${youtube}`;
@@ -314,6 +316,7 @@ const frontMatter = [
   ...(subtitle ? [`subtitle: ${subtitle}`] : [`description: ${description}`]),
   `slug: ${slug}`,
   `pubDate: ${toKolkata(dateIso)}`,
+  ...(canonical ? [`source: ${canonical}`] : []),
   ...(coverLine ? [coverLine] : []),
   ...(coverLine && coverAlt ? [`coverAlt: ${coverAlt}`] : []),
   '---',

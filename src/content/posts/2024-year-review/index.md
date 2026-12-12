@@ -2,6 +2,7 @@
 title: 2024, A Year in Review
 subtitle: 2024, another year not wasted.
 slug: 2024-year-review
+source: https://www.linkedin.com/pulse/2024-year-review-sumant-vanage-yekrf/
 pubDate: 2024-12-31T17:38:09+05:30
 cover: ./cover.png
 coverAlt: "2024 in outline type over a pale hexagon pattern, captioned A Year in Review"

@@ -3,6 +3,7 @@ title: Seriously publishing a video game, my 2 year journey so far.
 subtitle: The game I have been working on, recently completed 2 years of development. Read about it below.
 description: A spaceship drift racing game development adventure
 slug: anxracers-2-year-journey
+source: https://www.linkedin.com/pulse/seriously-publishing-video-game-my-2-year-journey-so-far-vanage-hc5xf/
 pubDate: 2024-01-26T19:45:00+05:30
 cover: ./hero.png
 coverAlt: A spaceship drifting through a neon ring gate

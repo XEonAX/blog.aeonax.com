@@ -2,6 +2,7 @@
 title: Frolicking around with LLM assisted creation
 subtitle: Everyone seems to be putting something or the other on LinkedIn. Here is my article, written manually (Like the olden times)
 slug: frolicking-around-llm-assisted-creation
+source: https://www.linkedin.com/pulse/frolicking-around-llm-assisted-creation-sumant-vanage-ksfef/
 pubDate: 2026-05-01T08:34:36+05:30
 cover: ./cover.png
 coverAlt: A cheerful robot leaping out of a laptop, trailing floating documents and images

@@ -2,6 +2,7 @@
 title: Attempts at Machine Learning
 subtitle: I made an AI do flips in a 4-wheeled bot
 slug: attempts-at-machine-learning
+source: https://www.linkedin.com/pulse/attempts-machine-learning-sumant-vanage/
 pubDate: 2020-07-17T02:07:37+05:30
 cover: ./cover.webp
 coverAlt: A white four-wheeled bot on a blue prototype grid, facing a cone-shaped target

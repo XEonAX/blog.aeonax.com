@@ -26,6 +26,7 @@ by `src/content.config.ts`; a bad field fails the build with the field name.
 ---
 title: Attempts at Machine Learning
 subtitle: The author's one-line summary; shown in the list, not in the article
+source: https://example.com/original   # where it was first published; never rendered
 description: Optional meta summary for search, RSS and the list; falls back to subtitle.
 slug: attempts-at-machine-learning   # the public URL, permanent
 pubDate: 2020-07-17T02:07:37+05:30
@@ -39,6 +40,8 @@ draft: false                          # optional, defaults to false
 
 Rules:
 
+- `source` is provenance only. Record it, never render it, and never link to
+  LinkedIn from the site.
 - `subtitle` is the author's words — never invent one. If a post has no
   subtitle, omit it; the page simply shows the title.
 - **Never change an existing `slug`.** Links and search results depend on it.
