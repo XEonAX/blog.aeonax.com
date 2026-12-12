@@ -3,7 +3,7 @@ export const SITE = {
   tagline: 'Grower of Codes, Maker of Art, Hacker of softwares',
   description:
     'Notes on games, machine-learning experiments, and the things built along the way.',
-  author: 'Sumant Vanage',
+  author: 'AEonAX',
   url: 'https://blog.aeonax.com',
   social: [
     { name: 'GitHub', url: 'https://github.com/xeonax' },

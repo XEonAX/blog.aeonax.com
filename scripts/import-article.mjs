@@ -30,10 +30,11 @@ const outRoot = flag('out', 'src/content/posts');
 // be passed by hand: the one-line summary shown in the post list
 const subtitle = flag('subtitle');
 
-// LinkedIn slugs that differ from the slug this blog publishes under.
-const INTERNAL_ALIASES = {
-  'seriously-publishing-video-game-my-2-year-journey-so-far': 'anxracers-2-year-journey',
-};
+async function listPosts() {
+  const { readdir } = await import('node:fs/promises');
+  const entries = await readdir(outRoot, { withFileTypes: true });
+  return entries.filter((entry) => entry.isDirectory()).map((entry) => entry.name);
+}
 const html = input.startsWith('http')
   ? await fetch(input, { headers: { 'user-agent': UA } }).then((r) => r.text())
   : await readFile(input, 'utf8');
@@ -45,10 +46,13 @@ const pick = (selector, attr = null) => {
 };
 
 const canonical = pick('link[rel="canonical"]', 'href') ?? '';
-const slug =
-  flag('slug') ??
-  canonical.split('/').filter(Boolean).pop()?.replace(/-sumant-vanage(-[a-z0-9]+)?$/, '') ??
-  'untitled';
+// LinkedIn slugs end in an author handle and a hash; pass the published slug
+// explicitly rather than guessing at it.
+const slug = flag('slug');
+if (!slug) {
+  console.error('--slug is required (the URL slug this post should live at)');
+  process.exit(1);
+}
 
 const title = (pick('h1') ?? pick('meta[property="og:title"]', 'content') ?? pick('title') ?? slug)
   .replace(/\s+/g, ' ')
@@ -186,11 +190,14 @@ async function embedBlock(iframe) {
   const label = (iframe.getAttribute('title') ?? '').trim().replace(/[[\]]/g, '');
   const { youtube, link, pulse } = await resolveEmbed(articleId);
   if (pulse) {
-    const linked = pulse.split('/pulse/')[1].split('/')[0].replace(/-sumant-vanage(-[a-z0-9]+)?$/, '');
-    const known = INTERNAL_ALIASES[linked] ?? linked;
-    if (existsSync(join('src/content/posts', known))) {
-      return `[${label || known}](/posts/${known}/)`;
-    }
+    // a LinkedIn article whose slug starts with one of ours is that post
+    const pulseSlug = pulse.split('/pulse/')[1].split('/')[0];
+    const known = (await listPosts())
+      .filter((dir) => pulseSlug.startsWith(dir))
+      .sort((a, b) => b.length - a.length)[0];
+    if (known) return `[${label || known}](/posts/${known}/)`;
+    // not one of ours: keep it as a link rather than dropping the reference
+    return label ? `[${label}](${pulse})` : pulse;
   }
   if (youtube) {
     const url = `https://www.youtube.com/watch?v=${youtube}`;
