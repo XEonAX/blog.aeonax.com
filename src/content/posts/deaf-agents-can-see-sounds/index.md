@@ -7,6 +7,8 @@ source: https://www.linkedin.com/pulse/deaf-agents-can-see-sounds-sumant-vanage-
 pubDate: 2026-10-19T23:57:59+05:30
 cover: ./cover.png
 coverAlt: ".-. --- -... --- - / ...- .. ... ..- .- .-.. .. --.. . ... / ... --- ..- -. -.."
+coverCaption: ".-. --- -... --- - / ...- .. ... ..- .- .-.. .. --.. . ... / ... --- ..- -. -.."
+coverCaptionMono: true
 ---
 
 While I was trying (2nd attempt after almost 5 years) to replicate a game poc from a MythicLegionDev

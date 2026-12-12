@@ -40,6 +40,8 @@ draft: false                          # optional, defaults to false
 
 Rules:
 
+- `coverCaptionMono: true` sets a caption in monospace — use it when the caption
+  is code people will copy (the Deaf cover's Morse), not prose.
 - `coverAlt` describes the image as it actually is, and is also emitted as
   `og:image:alt`. Never copy it from source metadata without checking the
   picture — except where the author's own alt is deliberate (the Deaf cover

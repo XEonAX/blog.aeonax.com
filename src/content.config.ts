@@ -27,6 +27,8 @@ const posts = defineCollection({
       cover: image().optional(),
       coverAlt: z.string().optional(),
       coverCaption: z.string().optional(),
+      /** render the cover caption in monospace, for captions that are code */
+      coverCaptionMono: z.boolean().default(false),
       /** set false for list/OG-only covers that should not open the article */
       coverInArticle: z.boolean().default(true),
       draft: z.boolean().default(false),
