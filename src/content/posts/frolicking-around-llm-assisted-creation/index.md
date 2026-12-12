@@ -7,7 +7,7 @@ cover: ./cover.png
 coverAlt: A cheerful robot leaping out of a laptop, trailing floating documents and images
 ---
 
-An year, a quarter, a month, and a day after my previous linkedin post, here we are again looking at another post.
+An year, a quarter, a month, and a day after [my previous linkedin post](/posts/2024-year-review/), here we are again looking at another post.
 
 Content Warning: Human written text, includes intentional typos and gramatical mistakes
 

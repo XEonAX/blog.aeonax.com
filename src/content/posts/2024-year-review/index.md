@@ -9,7 +9,7 @@ coverAlt: "2024 in outline type over a pale hexagon pattern, captioned A Year in
 
 Lots of stuff happened this year, many first time experiences, many achievements.
 
-It all started 12 months back, you guessed it right, on 1st Jan 2024, when this year started. Nothing special happened that day. But on 2nd Jan 2024, I posted my previous LinkedIn post
+It all started 12 months back, you guessed it right, on 1st Jan 2024, when this year started. Nothing special happened that day. But on 2nd Jan 2024, I posted [my previous LinkedIn post](/posts/anxracers-2-year-journey/)
 
 It was a post about my journey about designing, implementing, iterating and finally publishing a game worldwide for people to play and enjoy.
 
