@@ -9,8 +9,10 @@ pnpm build          # required before claiming anything works
 pnpm verify         # astro check + legacy URL check + internal link check
 ```
 
-If Markdown or image edits don't appear in `dist/`, clear both caches:
-`rm -rf .astro node_modules/.astro` and rebuild.
+If a change demonstrably did not reach `dist/`, clear both caches and rebuild:
+`rm -rf .astro node_modules/.astro`. Do this reactively, never as a habit —
+Astro already clears the content store when config or the schema changes, and
+a build normally picks up Markdown, image and plugin edits on its own.
 
 Never delete `.astro` while `pnpm dev` is running — it breaks the server's
 content-assets module and `image()` silently starts resolving to nothing
