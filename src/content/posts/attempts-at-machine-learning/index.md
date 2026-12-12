@@ -5,9 +5,8 @@ slug: attempts-at-machine-learning
 pubDate: 2020-07-17T02:07:37+05:30
 cover: ./cover.webp
 coverAlt: A white four-wheeled bot on a blue prototype grid, facing a cone-shaped target
+coverCaption: Bot bumbling towards the target
 ---
-
-![The bot and its target on the prototype board](./cover.webp "Bot bumbling towards the target")
 
 I was once fascinated by a video of AI playing a game of hide and seek. It showed how AI could learn to play, how it was fun to watch it play, and later on how it broke the rules set by its makers who had not thought that it would do so.
 

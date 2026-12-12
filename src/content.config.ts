@@ -23,6 +23,7 @@ const posts = defineCollection({
       updated: z.coerce.date().optional(),
       cover: image().optional(),
       coverAlt: z.string().optional(),
+      coverCaption: z.string().optional(),
       draft: z.boolean().default(false),
     }),
 });

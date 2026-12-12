@@ -7,8 +7,6 @@ cover: ./cover.png
 coverAlt: "2024 in outline type over a pale hexagon pattern, captioned A Year in Review"
 ---
 
-![2024 in outline type over a pale hexagon pattern](./cover.png)
-
 Lots of stuff happened this year, many first time experiences, many achievements.
 
 It all started 12 months back, you guessed it right, on 1st Jan 2024, when this year started. Nothing special happened that day. But on 2nd Jan 2024, I posted my previous LinkedIn post

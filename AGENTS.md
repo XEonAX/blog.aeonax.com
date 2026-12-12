@@ -23,8 +23,9 @@ title: Attempts at Machine Learning
 description: One sentence, used for meta tags, RSS and the index.
 slug: attempts-at-machine-learning   # the public URL, permanent
 pubDate: 2020-07-17T02:07:37+05:30
-cover: ./cover.webp                  # optional, used for og:image
+cover: ./cover.webp                  # optional; the post header image, also og:image
 coverAlt: What the cover shows
+coverCaption: Optional caption under the header image
 draft: false                          # optional, defaults to false
 ---
 ```
@@ -34,6 +35,8 @@ Rules:
 - **Never change an existing `slug`.** Links and search results depend on it.
 - `slug` must be lowercase words separated by dashes.
 - Folder names are free-form; the URL comes from `slug`, not the folder.
+- The cover is rendered above the body by the post layout — never repeat it
+  as a figure inside the Markdown.
 - Keep post figures and covers inside the post folder and reference them
   relatively (`./images/01-bot.webp`). Astro optimises them at build time.
 - Shared images (avatar, video posters) live in `src/images/` and are imported
