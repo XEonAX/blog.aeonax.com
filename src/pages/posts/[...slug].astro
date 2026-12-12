@@ -1,5 +1,5 @@
 ---
-import { Image } from 'astro:assets';
+import { Image, getImage } from 'astro:assets';
 import { getCollection, render } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
@@ -17,13 +17,16 @@ interface Props {
 const { post } = Astro.props;
 const { Content } = await render(post);
 const cover = post.data.cover;
+const ogImage = cover
+  ? await getImage({ src: cover, width: 1200, format: 'jpeg', quality: 82 })
+  : undefined;
 const description = post.data.description ?? post.data.subtitle ?? '';
 ---
 
 <Base
   title={post.data.title}
   description={description}
-  image={cover?.src}
+  image={ogImage?.src}
   imageAlt={post.data.coverAlt}
   article={{ published: post.data.pubDate, modified: post.data.updated }}
 >

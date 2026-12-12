@@ -12,11 +12,13 @@ export async function buildFeed(context: APIContext) {
     title: SITE.title,
     description: SITE.description,
     site: context.site ?? SITE.url,
+    xmlns: { dc: 'http://purl.org/dc/elements/1.1/' },
     items: posts.map((post) => ({
       title: post.data.title,
       description: post.data.description ?? post.data.subtitle ?? '',
       pubDate: post.data.pubDate,
       link: `/posts/${post.data.slug}/`,
+      customData: `<dc:creator>${SITE.author}</dc:creator>`,
     })),
     customData: '<language>en-us</language>',
   });
