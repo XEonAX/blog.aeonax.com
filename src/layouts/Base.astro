@@ -61,8 +61,9 @@ const pageTitle = Astro.url.pathname === '/' ? `${SITE.title} — ${SITE.tagline
     </script>
   </head>
   <body>
+    <a class="skip" href="#main">Skip to content</a>
     <Masthead />
-    <main class="shell">
+    <main class="shell" id="main">
       <slot />
     </main>
     <Footer />
