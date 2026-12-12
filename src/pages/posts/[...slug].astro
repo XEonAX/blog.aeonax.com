@@ -33,7 +33,6 @@ const description = post.data.description ?? post.data.subtitle ?? '';
         <span><time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time></span>
         <span>{readingTime(post.body)} min read</span>
       </p>
-      {post.data.subtitle && <p class="standfirst">{post.data.subtitle}</p>}
     </header>
 
     {cover && (

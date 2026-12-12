@@ -20,7 +20,7 @@ by `src/content.config.ts`; a bad field fails the build with the field name.
 ```yaml
 ---
 title: Attempts at Machine Learning
-subtitle: The line the author wrote under the title (shown on the post page)
+subtitle: The author's one-line summary; shown in the list, not in the article
 description: Optional meta summary for search, RSS and the list; falls back to subtitle.
 slug: attempts-at-machine-learning   # the public URL, permanent
 pubDate: 2020-07-17T02:07:37+05:30

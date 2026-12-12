@@ -27,7 +27,7 @@ if (!input) {
 
 const outRoot = flag('out', 'src/content/posts');
 // LinkedIn's subtitle does not survive into the saved page HTML, so it has to
-// be passed by hand: --subtitle "the line under the title"
+// be passed by hand: the one-line summary shown in the post list
 const subtitle = flag('subtitle');
 
 // LinkedIn slugs that differ from the slug this blog publishes under.
