@@ -50,7 +50,7 @@ Embeds need no shortcodes or components:
 [![Nihilistic AI](../../../images/videos/9m6jbNQ7R9s.jpg "Nihilistic AI")](https://www.youtube.com/watch?v=9m6jbNQ7R9s)
 ```
 
-Standalone images become numbered figures. A video is a Markdown image (the
+Standalone images become figures with an optional caption. A video is a Markdown image (the
 poster) wrapped in the YouTube link: the image goes through Astro's optimiser,
 the link is the no-JS fallback, and `src/lib/rehype-video.mjs` swaps in the
 player on click.
