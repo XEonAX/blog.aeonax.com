@@ -48,7 +48,7 @@ const description = post.data.description ?? post.data.subtitle ?? '';
           quality={82}
         />
         {post.data.coverCaption && (
-          <figcaption class:list={[{ 'is-code': post.data.coverCaptionMono }]}>{post.data.coverCaption}</figcaption>
+          <figcaption class:list={[{ 'is-code': post.data.coverCaptionMono }]} aria-hidden={post.data.coverCaptionMono ? 'true' : undefined}>{post.data.coverCaption}</figcaption>
         )}
       </figure>
     )}

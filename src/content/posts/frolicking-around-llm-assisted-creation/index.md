@@ -5,7 +5,7 @@ slug: frolicking-around-llm-assisted-creation
 source: https://www.linkedin.com/pulse/frolicking-around-llm-assisted-creation-sumant-vanage-ksfef/
 pubDate: 2026-05-01T08:34:36+05:30
 cover: ./cover.png
-coverAlt: "--- -. .-.. -.-- / .- .. / --. . -. . .-. .- - . -.. / - .... .. -. --. / .. -. / - .... . / .- .-. - .. -.-. .-.. ."
+coverAlt: Only AI generated thing in the article
 coverCaption: "--- -. .-.. -.-- / .- .. / --. . -. . .-. .- - . -.. / - .... .. -. --. / .. -. / - .... . / .- .-. - .. -.-. .-.. ."
 coverCaptionMono: true
 ---

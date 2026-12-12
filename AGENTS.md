@@ -41,11 +41,12 @@ draft: false                          # optional, defaults to false
 Rules:
 
 - `coverCaptionMono: true` sets a caption in monospace — use it when the caption
-  is code people will copy (the Deaf cover's Morse), not prose.
-- `coverAlt` describes the image as it actually is, and is also emitted as
-  `og:image:alt`. Never copy it from source metadata without checking the
-  picture — except where the author's own alt is deliberate (the Deaf cover
-  keeps its Morse, which spells the title).
+  is code people will copy (the Morse covers), not prose. Such captions are
+  hidden from assistive tech, because `coverAlt` already states what they mean.
+- `coverAlt` states what the image means, in plain words, and is also emitted as
+  `og:image:alt`. If the visible caption is a code or a puzzle, the alt is the
+  answer — an assistive-tech user should not have to decode anything. Never copy
+  alt from source metadata without checking the picture.
 - `source` is provenance only. Record it, never render it, and never link to
   LinkedIn from the site.
 - `subtitle` is the author's words — never invent one. If a post has no

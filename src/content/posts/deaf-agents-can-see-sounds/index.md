@@ -6,7 +6,7 @@ slug: deaf-agents-can-see-sounds
 source: https://www.linkedin.com/pulse/deaf-agents-can-see-sounds-sumant-vanage-712ff/
 pubDate: 2026-10-19T23:57:59+05:30
 cover: ./cover.png
-coverAlt: ".-. --- -... --- - / ...- .. ... ..- .- .-.. .. --.. . ... / ... --- ..- -. -.."
+coverAlt: Robot visualizes sound
 coverCaption: ".-. --- -... --- - / ...- .. ... ..- .- .-.. .. --.. . ... / ... --- ..- -. -.."
 coverCaptionMono: true
 ---
