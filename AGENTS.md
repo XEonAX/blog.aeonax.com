@@ -65,6 +65,20 @@ https://www.youtube.com/watch?v=9m6jbNQ7R9s
 
 A link that sits inside a sentence stays a link.
 
+## Design
+
+Every visible element must carry information: what something is, what state it
+is in, or where the reader can go next. If it only announces that someone knew
+how to make it, delete it.
+
+- No monospace eyebrows, serial numbers, "sheet"/"module" labels, badges, or
+  status dots unless they report a real, changing state.
+- No copy about the stack, the build, or the process. "Page not found", not a
+  metaphor about missing sheets.
+- Numbers on figures and headings only if something refers to them.
+- Prefer type hierarchy and spacing to borders, boxes and background texture.
+- One accent colour, chosen for a reason.
+
 ## Migrating external posts
 
 Preserve the author's words — including typos, odd capitalisation and jokes.
