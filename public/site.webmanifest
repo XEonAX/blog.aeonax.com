@@ -1,0 +1,13 @@
+{
+  "name": "AEonAX’s Blog",
+  "short_name": "AEonAX",
+  "description": "Notes on games, machine-learning experiments, and the things built along the way.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdfdfc",
+  "theme_color": "#0a6c7b",
+  "icons": [
+    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

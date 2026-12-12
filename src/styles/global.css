@@ -197,9 +197,10 @@ a:hover {
 }
 
 .wordmark {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
+  /* inline-block, not flex: a flex container whose first item is the avatar
+     takes that image's bottom edge as its baseline, which knocks the wordmark
+     off the nav's baseline. */
+  display: inline-block;
   font-family: var(--serif);
   font-size: 1.0625rem;
   font-weight: 600;
@@ -209,8 +210,11 @@ a:hover {
 }
 
 .wordmark img {
+  display: inline-block;   /* undo the global img { display: block } */
   width: 1.75rem;
   height: 1.75rem;
+  margin-right: 0.55rem;
+  vertical-align: middle;
   border-radius: 4px;
   object-fit: cover;
 }
