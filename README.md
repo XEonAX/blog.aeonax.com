@@ -42,6 +42,19 @@ publishes `dist/` to GitHub Pages.
 One-time setup after the first push: **Settings → Pages → Source: GitHub
 Actions**. The custom domain comes from `public/CNAME`.
 
+## Search engines
+
+Generated, no manual work: `/sitemap-index.xml` with a per-post `lastmod`,
+`/robots.txt`, canonical URLs, Open Graph and Twitter tags with image
+dimensions, and `BlogPosting` JSON-LD on every post. The 404 is `noindex`.
+
+Once, by hand:
+
+1. Verify the site in Google Search Console, then submit
+   `https://blog.aeonax.com/sitemap-index.xml`.
+2. Do the same in Bing Webmaster Tools — it can import the verification from
+   Search Console.
+
 ## Ground rules
 
 - **Slugs are permanent.** `/posts/<slug>/` URLs have been public since 2020.

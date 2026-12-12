@@ -29,6 +29,7 @@ const description = post.data.description ?? post.data.subtitle ?? '';
   title={post.data.title}
   description={description}
   image={ogImage?.src}
+  imageSize={ogImage ? { width: Number(ogImage.attributes.width), height: Number(ogImage.attributes.height) } : undefined}
   imageAlt={post.data.coverAlt}
   jsonLd={{
     '@context': 'https://schema.org',

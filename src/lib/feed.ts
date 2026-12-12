@@ -12,7 +12,10 @@ export async function buildFeed(context: APIContext) {
     title: SITE.title,
     description: SITE.description,
     site: context.site ?? SITE.url,
-    xmlns: { dc: 'http://purl.org/dc/elements/1.1/' },
+    xmlns: {
+      dc: 'http://purl.org/dc/elements/1.1/',
+      atom: 'http://www.w3.org/2005/Atom',
+    },
     items: posts.map((post) => ({
       title: post.data.title,
       description: post.data.description ?? post.data.subtitle ?? '',
@@ -20,6 +23,10 @@ export async function buildFeed(context: APIContext) {
       link: `/posts/${post.data.slug}/`,
       customData: `<dc:creator>${SITE.author}</dc:creator>`,
     })),
-    customData: '<language>en-us</language>',
+    customData: [
+      '<language>en-us</language>',
+      `<lastBuildDate>${new Date(Math.max(...posts.map((p) => p.data.pubDate.valueOf()))).toUTCString()}</lastBuildDate>`,
+      `<atom:link href="${new URL('/index.xml', context.site ?? SITE.url).href}" rel="self" type="application/rss+xml" />`,
+    ].join(''),
   });
 }
