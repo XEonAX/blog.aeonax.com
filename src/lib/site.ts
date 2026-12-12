@@ -1,5 +1,5 @@
 export const SITE = {
-  title: 'AEonAX',
+  title: 'AEonAX’s Blog',
   tagline: 'Grower of Codes, Maker of Art, Hacker of softwares',
   description:
     'Notes on games, machine-learning experiments, and the things built along the way.',
