@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import avatar from '../images/avatar.webp';
 import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
 import { getCollection } from 'astro:content';
@@ -20,7 +22,15 @@ const since = posts.length ? Math.min(...posts.map((post) => post.data.pubDate.g
       <p class="lede">{SITE.description}</p>
     </div>
     <figure class="titleblock">
-      <img src={SITE.avatar} alt="Portrait of Sumant Vanage" width="200" height="200" />
+      <Image
+        src={avatar}
+        alt="Portrait of Sumant Vanage"
+        widths={[160, 240, 320]}
+        sizes="(max-width: 46rem) 5.5rem, 12.5rem"
+        loading="eager"
+        fetchpriority="high"
+        quality={84}
+      />
       <dl>
         <div class="row"><dt>Sheets</dt><dd>{sheetCount}</dd></div>
         <div class="row"><dt>Since</dt><dd>{since}</dd></div>

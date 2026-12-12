@@ -9,8 +9,8 @@ pnpm build          # required before claiming anything works
 pnpm verify         # astro check + legacy URL check + internal link check
 ```
 
-If Markdown edits don't appear in `dist/`, the `.astro/` cache is stale:
-`rm -rf .astro` and rebuild.
+If Markdown or image edits don't appear in `dist/`, clear both caches:
+`rm -rf .astro node_modules/.astro` and rebuild.
 
 ## Content contract
 
@@ -34,9 +34,11 @@ Rules:
 - **Never change an existing `slug`.** Links and search results depend on it.
 - `slug` must be lowercase words separated by dashes.
 - Folder names are free-form; the URL comes from `slug`, not the folder.
-- Keep post assets inside the post folder and reference them relatively
-  (`./images/01-bot.webp`). Astro optimises them at build time.
-- Image sources are WebP where possible; the build emits sized variants.
+- Keep post figures and covers inside the post folder and reference them
+  relatively (`./images/01-bot.webp`). Astro optimises them at build time.
+- Shared images (avatar, video posters) live in `src/images/` and are imported
+  or referenced relatively; never put them in `public/`, which is not optimised.
+- `public/` is only for icons, the CNAME and fonts.
 
 ## Writing Markdown
 
@@ -45,13 +47,23 @@ Embeds need no shortcodes or components:
 ```md
 ![Alt text](./images/board.webp "Caption shown under the figure")
 
-https://www.youtube.com/watch?v=9m6jbNQ7R9s      -> poster, no caption
-[Nihilistic AI](https://www.youtube.com/watch?v=9m6jbNQ7R9s)  -> poster captioned
+[![Nihilistic AI](../../../images/videos/9m6jbNQ7R9s.jpg "Nihilistic AI")](https://www.youtube.com/watch?v=9m6jbNQ7R9s)
 ```
 
-Standalone images become numbered figures; standalone video links become
-click-to-load posters (see `src/lib/rehype-figure.mjs` and
-`src/lib/rehype-video.mjs`). A link that sits inside a sentence stays a link.
+Standalone images become numbered figures. A video is a Markdown image (the
+poster) wrapped in the YouTube link: the image goes through Astro's optimiser,
+the link is the no-JS fallback, and `src/lib/rehype-video.mjs` swaps in the
+player on click.
+
+`pnpm videos` fills in missing posters and rewrites bare YouTube links into that
+form, so write the plain link and run it:
+
+```md
+https://www.youtube.com/watch?v=9m6jbNQ7R9s
+[Nihilistic AI](https://www.youtube.com/watch?v=9m6jbNQ7R9s)
+```
+
+A link that sits inside a sentence stays a link.
 
 ## Migrating external posts
 

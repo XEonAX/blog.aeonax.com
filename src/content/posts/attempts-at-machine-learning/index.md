@@ -33,7 +33,7 @@ I thought this would be enough. So I let it train. Once the training was run for
 
 And surely it had learnt a thing. It had learnt to die, as quickly as possible. From the entire training it had learnt that existence is futile.
 
-[Nihilistic AI](https://www.youtube.com/watch?v=9m6jbNQ7R9s)
+[![Nihilistic AI](../../../images/videos/9m6jbNQ7R9s.jpg "Nihilistic AI")](https://www.youtube.com/watch?v=9m6jbNQ7R9s)
 
 In hindsight, It was my mistake, I hadn't set the rewards and penalties properly.
 
@@ -43,18 +43,18 @@ I rectified this by giving a big penalty when it falls below the board or on its
 
 And then it learnt to reach the target.
 
-[Survivor AI](https://www.youtube.com/watch?v=OqQMjodJLA0)
+[![Survivor AI](../../../images/videos/OqQMjodJLA0.jpg "Survivor AI")](https://www.youtube.com/watch?v=OqQMjodJLA0)
 
 From there I added an additional bonus if it had high angular velocity for a limited duration (we don't want it to learn to spin like a top)
 
-[Flippant AI](https://www.youtube.com/watch?v=NpSbNWvEDNE)
+[![Flippant AI](../../../images/videos/NpSbNWvEDNE.jpg "Flippant AI")](https://www.youtube.com/watch?v=NpSbNWvEDNE)
 
 Mission accomplished I would say 🤘
 
 Bonus Video of Flippants being trained
 
-[Flippants Training](https://www.youtube.com/watch?v=mKwLRaQ44AI)
+[![Flippants Training](../../../images/videos/mKwLRaQ44AI.jpg "Flippants Training")](https://www.youtube.com/watch?v=mKwLRaQ44AI)
 
 AI playing a game of hide and seek
 
-[Multi-Agent Hide and Seek](https://www.youtube.com/watch?v=kopoLzvh5jY)
+[![Multi-Agent Hide and Seek](../../../images/videos/kopoLzvh5jY.jpg "Multi-Agent Hide and Seek")](https://www.youtube.com/watch?v=kopoLzvh5jY)

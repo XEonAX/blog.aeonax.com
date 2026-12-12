@@ -15,6 +15,7 @@ Plain Markdown in, static HTML out — no database, no runtime, no comments widg
 | `pnpm dev` | Local dev server on :4321 |
 | `pnpm build` | Writes the site to `dist/` |
 | `pnpm preview` | Serves `dist/` |
+| `pnpm videos` | Downloads missing YouTube posters into `src/images/videos` |
 | `pnpm check` | Type-checks `.astro` files and content schemas |
 | `pnpm check:urls` | Asserts the legacy URLs still exist in `dist/` |
 | `pnpm check:links` | Fails on broken internal links or anchors |
@@ -27,8 +28,9 @@ src/content/posts/<folder>/index.md   one post, with its images beside it
 src/content.config.ts                 front matter schema (the contract)
 src/layouts/Base.astro                document shell, meta, fonts
 src/lib/rehype-*.mjs                  image figures, YouTube posters
+src/images/                           site images (avatar), video posters
 src/styles/global.css                 the whole design system
-public/                               fonts, icons, CNAME
+public/                               fonts, icons, CNAME — no photos
 scripts/                              URL and link checks
 ```
 
@@ -50,5 +52,10 @@ Actions**. The custom domain comes from `public/CNAME`.
 - **Add verification, not machinery.** If a new feature needs a dependency,
   it should earn it.
 
-`.astro/` caches rendered Markdown. If an edit doesn't show up in `dist/`,
-`rm -rf .astro` and rebuild.
+Images are never served from `public/`: post figures and covers sit in the post
+bundle, posters and the avatar in `src/images/`, and all of them go through
+Astro's image pipeline (sized WebP, hashed filenames).
+
+`.astro/` and `node_modules/.astro/` cache rendered Markdown and transformed
+images. If an edit doesn't show up in `dist/`, `rm -rf .astro node_modules/.astro`
+and rebuild.

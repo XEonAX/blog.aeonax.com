@@ -51,6 +51,41 @@ export function rehypeVideo() {
       const id = youtubeId(href);
       if (!id) return;
 
+      // A poster image authored in Markdown (already optimised by Astro's
+      // image pipeline) only needs the framing, not a second <img>.
+      const authoredPoster = link.children.find(
+        (child) => child.type === 'element' && child.tagName === 'img',
+      );
+      if (authoredPoster) {
+        const caption =
+          (authoredPoster.properties?.title ?? authoredPoster.properties?.alt ?? '').trim() ||
+          textOf(link).trim();
+        authoredPoster.properties = { ...authoredPoster.properties };
+        delete authoredPoster.properties.title;
+        if (!authoredPoster.properties.alt) authoredPoster.properties.alt = '';
+
+        link.properties = {
+          ...link.properties,
+          className: ['video-poster'],
+          'data-video-id': id,
+          'data-video-title': caption || 'Video',
+          'aria-label': caption ? `Play video: ${caption}` : 'Play video on YouTube',
+        };
+
+        link.children.push(el('span', { className: ['video-play'], 'aria-hidden': 'true' }));
+
+        const children = [link];
+        if (caption) {
+          children.push(el('figcaption', { className: ['caption'] }, [{ type: 'text', value: caption }]));
+        }
+        parent.children[index] = el(
+          'figure',
+          { className: ['figure', 'video', ...(caption ? ['has-caption'] : [])] },
+          children,
+        );
+        return;
+      }
+
       const label = textOf(link).trim();
       const caption = label && !label.startsWith('http') ? label : '';
       const watchUrl = `https://www.youtube.com/watch?v=${id}`;
@@ -63,12 +98,15 @@ export function rehypeVideo() {
         'aria-label': caption ? `Play video: ${caption}` : 'Play video on YouTube',
       }, [
         el('img', {
-          src: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`,
+          src: `/videos/${id}.jpg`,
           alt: '',
-          width: 480,
-          height: 360,
+          width: 1280,
+          height: 720,
           loading: 'lazy',
           decoding: 'async',
+          // posters are fetched by scripts/fetch-posters.mjs; fall back to the
+          // CDN if a new video was added without running it
+          onerror: `this.onerror=null;this.src='https://i.ytimg.com/vi/${id}/hqdefault.jpg'`,
         }),
         el('span', { className: ['video-play'], 'aria-hidden': 'true' }),
       ]);

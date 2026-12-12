@@ -5,7 +5,6 @@ export const SITE = {
     'Notes on games, machine-learning experiments, and the things built along the way.',
   author: 'Sumant Vanage',
   url: 'https://blog.aeonax.com',
-  avatar: '/avatar.webp',
   social: [
     { name: 'GitHub', url: 'https://github.com/xeonax' },
     { name: 'X', url: 'https://twitter.com/aeonax' },
