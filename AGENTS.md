@@ -103,6 +103,11 @@ how to make it, delete it.
 
 ## Migrating external posts
 
+Figure captions live in `<figcaption>` next to the image, not in `alt`. Both
+must be carried over: `alt` describes the picture, the caption is the author's
+own line under it. If the source has no caption, do not invent one — the alt
+is enough.
+
 Preserve the author's words — including typos, odd capitalisation and jokes.
 Adapt structure only: headings, image captions, embeds. Do not "improve"
 sentences, do not summarise, do not add introductions.

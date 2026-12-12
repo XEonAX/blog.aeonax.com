@@ -35,9 +35,9 @@ The first thing it did was to visualize the sound
 
 And then it did some maths, observed the spectograms, spent some tokens thinking about why does the alarm stop earlier than firing of the shot. I clarified that it does end early. and finally it wrote one python which de-claxoned the sound effect
 
-![The model's write-up](./images/03-image.png "What the claxon actually was, and how it removed it.")
+![The model's write-up](./images/03-image.png "Its explanation")
 
-![Spectrograms before and after](./images/04-image.png "Original with the claxon on top; claxon removed below.")
+![Spectrograms before and after](./images/04-image.png "Top is the original — you can see the seven bright alarm blocks marching across 1.4–11.5 s")
 
 You can hear the before (it sounds epic) and after below (ai-generated warning!)
 

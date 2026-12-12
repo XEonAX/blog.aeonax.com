@@ -165,6 +165,15 @@ function inline(node) {
     .join('');
 }
 
+function captionOf(img) {
+  let node = img.parentNode;
+  for (let depth = 0; depth < 4 && node; depth += 1, node = node.parentNode) {
+    const caption = node.querySelector?.('figcaption');
+    if (caption) return caption.text.replace(/\s+/g, ' ').trim();
+  }
+  return '';
+}
+
 const srcOf = (img) =>
   img.getAttribute('data-li-src') ?? img.getAttribute('data-delayed-url') ?? img.getAttribute('src');
 
@@ -180,8 +189,9 @@ async function imageBlock(img) {
     .slice(0, 40)}`;
   const name = await download(url, base);
   if (isGenericAlt(alt)) needsAlt.push(name);
-  const caption = isGenericAlt(alt) ? '' : ` "${alt.replace(/"/g, "'")}"`;
-  return `![${isGenericAlt(alt) ? 'Figure' : alt}](./images/${name}${caption})`;
+  const caption = captionOf(img).replace(/"/g, "'");
+  const title = caption ? ` "${caption}"` : '';
+  return `![${isGenericAlt(alt) ? '' : alt.replace(/"/g, "'")}](./images/${name}${title})`;
 }
 
 async function embedBlock(iframe) {

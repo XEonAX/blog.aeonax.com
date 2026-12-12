@@ -16,7 +16,7 @@ It was a post about my journey about designing, implementing, iterating and fina
 
 The game is still alive and people are still playing it, as the servers are not ded™ yet. 2 more years to go as per original plan.
 
-![New player registrations per day and total players: flat through 2023, then a steep climb in 2024.](./images/01-image.png)
+![New player registrations per day and total players: flat through 2023, then a steep climb in 2024.](./images/01-image.png "37K+ in-game registrations as of Christmas Day of 2024")
 
 Its running a bit on auto-pilot. I have made the multiplayer server opensource and self-hostable. A new official spaceship has been added.
 
