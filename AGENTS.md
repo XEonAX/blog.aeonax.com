@@ -77,6 +77,23 @@ poster) wrapped in the YouTube link: the image goes through Astro's optimiser,
 the link is the no-JS fallback, and `src/lib/rehype-video.mjs` swaps in the
 player on click.
 
+A link card is the same shape, with a non-YouTube href:
+
+```bash
+pnpm link-card https://example.com/thing --slug my-post --name thing
+```
+
+That records the link's Open Graph title, description and domain in
+`src/data/previews.json` and copies its image into the post. Then write:
+
+```md
+[![](./images/card-thing.png)](https://example.com/thing)
+```
+
+`src/lib/rehype-link-card.mjs` renders it as a card; a URL without an entry in
+`previews.json` stays a plain image link, and the build never fetches previews
+itself — `pnpm link-card` is the only step that touches the network.
+
 `pnpm videos` fills in missing posters and rewrites bare YouTube links into that
 form, so write the plain link and run it:
 

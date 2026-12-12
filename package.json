@@ -11,7 +11,8 @@
     "check:links": "node scripts/check-links.mjs",
     "check:urls": "node scripts/check-urls.mjs",
     "verify": "astro check && node scripts/check-urls.mjs && node scripts/check-links.mjs",
-    "videos": "node scripts/sync-videos.mjs"
+    "videos": "node scripts/sync-videos.mjs",
+    "link-card": "node scripts/fetch-preview.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.4.0",

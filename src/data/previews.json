@@ -1,0 +1,50 @@
+{
+  "https://store.steampowered.com/app/1091500/Cyberpunk_2077/": {
+    "title": "Cyberpunk 2077 on Steam",
+    "description": "Cyberpunk 2077 is an open-world, action-adventure RPG set in the dark future of Night City — a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
+    "domain": "store.steampowered.com",
+    "image": "card-cyberpunk.jpg"
+  },
+  "https://towerpunk.aeonax.com": {
+    "title": "TowerPunk: Cyber Defence",
+    "description": "Defend the NetWatch Core against waves of Rogue AIs breaching the Blackwall. A real-time tower defence game set in a Cyberpunk 2077-inspired world of neon grids and digital warfare.",
+    "domain": "towerpunk.aeonax.com",
+    "image": "card-towerpunk.png"
+  },
+  "https://rpg.aeonax.com/": {
+    "title": "ANXRPG - Turn-Based Fighting RPG",
+    "description": "A web based turn based fighting based role based playing game with 6 character types, 100 stages, deep progression systems, and strategic combat. Play in your browser!",
+    "domain": "rpg.aeonax.com",
+    "image": "card-rpg.png"
+  },
+  "https://github.com/XEonAX/ClawPilot": {
+    "title": "GitHub - XEonAX/ClawPilot: Claw with dotnet, sqlite and openrouter",
+    "description": "Claw with dotnet, sqlite and openrouter. Contribute to XEonAX/ClawPilot development by creating an account on GitHub.",
+    "domain": "github.com",
+    "image": "card-clawpilot.png"
+  },
+  "https://store.steampowered.com/news/app/2196780/view/3980686873599600658": {
+    "title": "ANXRacers - Drift Space - A wild spaceship has appeared - Steam News",
+    "description": "A new spaceship is available for everyone in the shipyard",
+    "domain": "store.steampowered.com",
+    "image": "card-steam-news.png"
+  },
+  "https://trails.aeonax.com/": {
+    "title": "ANX.Trails - Realtime Multiplayer Neon Trails and Pings",
+    "description": "Make neon glowing trails with your friends on our canvas. A playful playground for your loved ones.",
+    "domain": "trails.aeonax.com",
+    "image": "card-trails.png"
+  },
+  "https://guid.aeonax.com/": {
+    "title": "ANX.Guid.Generator - Generate Geek-Friendly GUIDs",
+    "description": "Create recognizable GUIDs from Hex-l33t words. Use this to generate constant GUIDs when needed. Guaranteed not to be unique.",
+    "domain": "guid.aeonax.com",
+    "image": "card-guid.webp"
+  },
+  "https://stonks.aeonax.com/": {
+    "title": "ANXStonks",
+    "description": "ANXStonks is an application that helps you make and lose money. It will also help you keep a watch on your portfolio one day. Maybe.",
+    "domain": "stonks.aeonax.com",
+    "image": "card-stonks.png"
+  }
+}

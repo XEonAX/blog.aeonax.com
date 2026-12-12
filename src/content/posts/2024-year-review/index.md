@@ -20,7 +20,7 @@ The game is still alive and people are still playing it, as the servers are not 
 
 Its running a bit on auto-pilot. I have made the multiplayer server opensource and self-hostable. A new official spaceship has been added.
 
-[ANXRacers - Drift Space - A wild spaceship has appeared - Steam News](https://store.steampowered.com/news/app/2196780/view/3980686873599600658)
+[![](./images/card-steam-news.png)](https://store.steampowered.com/news/app/2196780/view/3980686873599600658)
 
 But enough updates about the game.
 
@@ -46,7 +46,7 @@ A stock screener, because his workflow based on google sheets and python was too
 
 So I made this over a period of 2 months. Its based on awesome UI Kit from https://tabler.io/
 
-[ANXStonks](https://stonks.aeonax.com/)
+[![](./images/card-stonks.png)](https://stonks.aeonax.com/)
 
 This is how it looks inside. Made using tabler, datatables, handlebars and vite for the frontend, .NET Core, dapper and sqlite on the backend.
 
@@ -56,7 +56,7 @@ This is how it looks inside. Made using tabler, datatables, handlebars and vite 
 
 Few months after this I worked on a fun project ANXTrails with the help of OpenAI's ChatGPT
 
-[ANX.Trails - Realtime Multiplayer Neon Trails and Pings](https://trails.aeonax.com/)
+[![](./images/card-trails.png)](https://trails.aeonax.com/)
 
 Its a digital art canvas thing, where you draw neon glowy trails by moving your mouse or finger over a touch screen, taps and clicks make pinging sound as per the square you interact with. Same is seen and heard by others users who have this canvas open. I have been lucky to see some unknown user play a song on this.
 
@@ -72,7 +72,7 @@ Near the end of the year, one long evening I made ANXGuid - a non-unique Guid Ge
 
 Made using ChatGPT, bootstrap and javascript.
 
-[ANX.Guid.Generator - Generate Geek-Friendly GUIDs](https://guid.aeonax.com/)
+[![](./images/card-guid.webp)](https://guid.aeonax.com/)
 
 * * *
 

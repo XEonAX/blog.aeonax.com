@@ -38,7 +38,7 @@ When making something becomes easy, you also tend to drop working on it faster. 
 
 During this period Clair Obscur: Expedition 33, a RPG game with turn-based fighting was released. And since I didn't have the hardware to play I just watched the gameplay on Youtube. Its a very artistic game. It inspired me to create a below vibecoded game. Note the vibecoded, LLM generated look. I used VueJS since we use that at work.
 
-[ANXRPG - Turn-Based Fighting RPG](https://rpg.aeonax.com/)
+[![](./images/card-rpg.png)](https://rpg.aeonax.com/)
 
 Where's the fun in using LLM assistance to create a game when you can create a game that uses LLM assistance to generate a game world as you play. This was in terminal - text based RPG game. Sadly I do not have a screenshot recorded. (I also do not have ollama installed, I now use llama.cpp) but you can see the rapid prototyping below https://github.com/XEonAX/ANXTextralis
 
@@ -68,7 +68,7 @@ Then suddenly Clawdbot went viral, they renamed it twice, finally settling on Op
 
 So made my own, ClawPilot using VSCode Copilot.
 
-[GitHub - XEonAX/ClawPilot: Claw with dotnet, sqlite and openrouter](https://github.com/XEonAX/ClawPilot)
+[![](./images/card-clawpilot.png)](https://github.com/XEonAX/ClawPilot)
 
 As seen below in action
 
@@ -78,11 +78,11 @@ As seen below in action
 
 Then CD Projekt Red's Cyberpunk 2077 went on sale. Its an open-world, action-adventure RPG with deep lore. Runs on Silicon Mac.
 
-[Cyberpunk 2077 on Steam](https://store.steampowered.com/app/1091500/Cyberpunk_2077/)
+[![](./images/card-cyberpunk.jpg)](https://store.steampowered.com/app/1091500/Cyberpunk_2077/)
 
 After finishing the game, I was itching to create something, with LLM assistance I could create stuff faster. But wanted to create something which had a bit more efforts (tokens I mean) put in. Spent 1.5 months of VSCode Copilot Pro and created this. Creating something like this without LLM assistance would have taken me atleast 4 months. But then I would have learnt to use PixiJS and HowlerJS well. Which I currently have used without even opening their documentation pages.
 
-[TowerPunk: Cyber Defence](https://towerpunk.aeonax.com)
+[![](./images/card-towerpunk.png)](https://towerpunk.aeonax.com)
 
 Then VSCode Copilot dropped Opus models from Copilot Pro. Why even call it Pro. I knew they had initially priced it way lower than sustainable, they were doing request based pricing instead of token based. That's why I got an annual subscription. It was good while it lasted. They made radical changes recently. Like removing Opus from Pro. and making the multiplier for Opus 27x from current 3x.
 
