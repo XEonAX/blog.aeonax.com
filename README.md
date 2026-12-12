@@ -1,0 +1,54 @@
+# blog.aeonax.com
+
+Static site for [blog.aeonax.com](https://blog.aeonax.com), built with Astro.
+Plain Markdown in, static HTML out — no database, no runtime, no comments widget.
+
+## Requirements
+
+- Node 22 or newer
+- pnpm 11 (`corepack enable pnpm`)
+
+## Commands
+
+| Command | What it does |
+| --- | --- |
+| `pnpm dev` | Local dev server on :4321 |
+| `pnpm build` | Writes the site to `dist/` |
+| `pnpm preview` | Serves `dist/` |
+| `pnpm check` | Type-checks `.astro` files and content schemas |
+| `pnpm check:urls` | Asserts the legacy URLs still exist in `dist/` |
+| `pnpm check:links` | Fails on broken internal links or anchors |
+| `pnpm verify` | All of the above, in CI order |
+
+## Layout
+
+```
+src/content/posts/<folder>/index.md   one post, with its images beside it
+src/content.config.ts                 front matter schema (the contract)
+src/layouts/Base.astro                document shell, meta, fonts
+src/lib/rehype-*.mjs                  image figures, YouTube posters
+src/styles/global.css                 the whole design system
+public/                               fonts, icons, CNAME
+scripts/                              URL and link checks
+```
+
+## Publishing
+
+Push to `master`. GitHub Actions type-checks, builds, verifies links, and
+publishes `dist/` to GitHub Pages.
+
+One-time setup after the first push: **Settings → Pages → Source: GitHub
+Actions**. The custom domain comes from `public/CNAME`.
+
+## Ground rules
+
+- **Slugs are permanent.** `/posts/<slug>/` URLs have been public since 2020.
+  Renaming one breaks inbound links and search results.
+- **Prose is the author's.** Migrated posts keep their original wording, typos
+  included. Fix facts or links, never voice.
+- **No MDX, no shortcodes.** Posts are Markdown; embeds are ordinary links.
+- **Add verification, not machinery.** If a new feature needs a dependency,
+  it should earn it.
+
+`.astro/` caches rendered Markdown. If an edit doesn't show up in `dist/`,
+`rm -rf .astro` and rebuild.
