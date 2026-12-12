@@ -5,7 +5,9 @@ slug: frolicking-around-llm-assisted-creation
 source: https://www.linkedin.com/pulse/frolicking-around-llm-assisted-creation-sumant-vanage-ksfef/
 pubDate: 2026-05-01T08:34:36+05:30
 cover: ./cover.png
-coverAlt: A robot leaping beside an open laptop, with image, document and idea cards floating out of the screen
+coverAlt: "--- -. .-.. -.-- / .- .. / --. . -. . .-. .- - . -.. / - .... .. -. --. / .. -. / - .... . / .- .-. - .. -.-. .-.. ."
+coverCaption: "--- -. .-.. -.-- / .- .. / --. . -. . .-. .- - . -.. / - .... .. -. --. / .. -. / - .... . / .- .-. - .. -.-. .-.. ."
+coverCaptionMono: true
 ---
 
 An year, a quarter, a month, and a day after [my previous linkedin post](/posts/2024-year-review/), here we are again looking at another post.
