@@ -16,7 +16,7 @@ It was a post about my journey about designing, implementing, iterating and fina
 
 The game is still alive and people are still playing it, as the servers are not ded™ yet. 2 more years to go as per original plan.
 
-![](./images/01-image.png)
+![New player registrations per day and total players: flat through 2023, then a steep climb in 2024.](./images/01-image.png)
 
 Its running a bit on auto-pilot. I have made the multiplayer server opensource and self-hostable. A new official spaceship has been added.
 
@@ -50,7 +50,7 @@ So I made this over a period of 2 months. Its based on awesome UI Kit from https
 
 This is how it looks inside. Made using tabler, datatables, handlebars and vite for the frontend, .NET Core, dapper and sqlite on the backend.
 
-![](./images/02-image.png)
+![The ANXStonks dashboard: stock set list, analysis parameters, query builder, candlestick and MACD charts.](./images/02-image.png)
 
 * * *
 

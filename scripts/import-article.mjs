@@ -128,6 +128,7 @@ async function resolveEmbed(articleId) {
 }
 
 let imageCount = 0;
+const needsAlt = [];
 async function downloadTo(url, targetDir, base) {
   const response = await fetch(url, {
     headers: { 'user-agent': UA, referer: 'https://www.linkedin.com/' },
@@ -178,6 +179,7 @@ async function imageBlock(img) {
     .replace(/^-|-$/g, '')
     .slice(0, 40)}`;
   const name = await download(url, base);
+  if (isGenericAlt(alt)) needsAlt.push(name);
   const caption = isGenericAlt(alt) ? '' : ` "${alt.replace(/"/g, "'")}"`;
   return `![${isGenericAlt(alt) ? 'Figure' : alt}](./images/${name}${caption})`;
 }
@@ -323,6 +325,11 @@ const frontMatter = [
 ].join('\n');
 
 await writeFile(join(dir, 'index.md'), `${frontMatter}\n\n${blocks.join('\n\n')}\n`, 'utf8');
+
+if (needsAlt.length) {
+  console.warn(`\n${needsAlt.length} image(s) had no usable alt at the source — write them:`);
+  for (const name of needsAlt) console.warn(`  images/${name}`);
+}
 
 console.log(
   JSON.stringify(
