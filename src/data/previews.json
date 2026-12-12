@@ -1,7 +1,7 @@
 {
   "https://store.steampowered.com/app/1091500/Cyberpunk_2077/": {
     "title": "Cyberpunk 2077 on Steam",
-    "description": "Cyberpunk 2077 is an open-world, action-adventure RPG set in the dark future of Night City \u2014 a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
+    "description": "Cyberpunk 2077 is an open-world, action-adventure RPG set in the dark future of Night City — a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
     "domain": "store.steampowered.com",
     "image": "card-cyberpunk.jpg"
   },
@@ -48,9 +48,10 @@
     "image": "card-stonks.png"
   },
   "https://freesound.org/people/newlocknew/sounds/565451/": {
-    "title": "Plasma cannon at the space station.Charge and shot(11lrs,mltprcssng).wav by newlocknew",
-    "description": "",
+    "title": "Plasma cannon at the space station.Charge and shot(11lrs,mltprcssng).wav",
+    "description": "Sound design of the plasma cannon charging and firing at the space station. Enjoy it. I ask you, if possible, to help this wonderful site (not me) stay afloat and develop further.",
     "domain": "freesound.org",
+    "site": "Freesound",
     "image": "card-freesound.png"
   }
 }

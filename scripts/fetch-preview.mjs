@@ -38,10 +38,19 @@ const doc = parse(await response.text());
 const meta = (prop) =>
   doc.querySelector(`meta[property="${prop}"], meta[name="${prop}"]`)?.getAttribute('content') ?? '';
 
-const title = meta('og:title') || doc.querySelector('title')?.text.trim() || url;
-const rawDescription = meta('og:description') || meta('description') || '';
-const description = rawDescription.replace(/\s+/g, ' ').trim();
+// Twitter card fields are usually written for previews; Open Graph fields are
+// often assembled from site boilerplate (Freesound's og:title appends the
+// uploader, its og:description is the site tagline).
+const first = (...values) => values.find((value) => value && value.trim()) ?? '';
+const title = first(meta('twitter:title'), meta('og:title'), doc.querySelector('title')?.text) || url;
+const description = first(meta('twitter:description'), meta('og:description'), meta('description'))
+  .replace(/<[^>]*>/g, ' ')          // some sites embed markup in the attribute
+  .replace(/\s+/g, ' ')
+  .trim()
+  .slice(0, 180)
+  .replace(/\s+\S*$/, '');
 const ogImage = meta('og:image') || meta('twitter:image');
+const site = meta('og:site_name').trim();
 
 let imageFile = null;
 if (localImage) {
@@ -68,6 +77,7 @@ data[url] = {
   title: title.replace(/\s+/g, ' ').trim(),
   description: description.slice(0, 200),
   domain: new URL(url).hostname.replace(/^www\./, ''),
+  ...(site ? { site } : {}),
   image: imageFile,
 };
 await mkdir('src/data', { recursive: true });

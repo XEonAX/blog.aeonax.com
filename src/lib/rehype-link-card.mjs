@@ -44,12 +44,16 @@ export function rehypeLinkCard() {
 
       img.properties = { ...img.properties, alt: '', className: ['link-card-thumb'] };
 
+      // a site name that just repeats the title tells the reader nothing
+      const label =
+        meta.site && meta.site.toLowerCase() !== meta.title.toLowerCase() ? meta.site : meta.domain;
+
       const text = el('span', { className: ['link-card-text'] }, [
         el('span', { className: ['link-card-title'] }, [{ type: 'text', value: meta.title }]),
         ...(meta.description
           ? [el('span', { className: ['link-card-desc'] }, [{ type: 'text', value: meta.description }])]
           : []),
-        el('span', { className: ['link-card-domain'] }, [{ type: 'text', value: meta.domain }]),
+        el('span', { className: ['link-card-domain'] }, [{ type: 'text', value: label }]),
       ]);
 
       link.properties = { ...link.properties, className: ['link-card-link'] };

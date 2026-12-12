@@ -689,6 +689,10 @@ a:hover {
 }
 
 .link-card-title {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
   font-weight: 600;
   line-height: 1.3;
 }
