@@ -1,10 +1,10 @@
 ---
 title: Seriously publishing a video game, my 2 year journey so far.
 description: A spaceship drift racing game development adventure
-date: 2024-01-26T19:45:00+05:30
-preview: /posts/anxracers-2-year-journey/hero.png
 slug: anxracers-2-year-journey
-published: true
+pubDate: 2024-01-26T19:45:00+05:30
+cover: ./hero.png
+coverAlt: A spaceship drifting through a neon ring gate
 ---
 
 Content Warning: Too many words, distractions, programmer art, brackets, videos, geeky terms, hyperlinks, attempts at humor.
@@ -24,33 +24,33 @@ In early 2021, after my previous 2 year long personal project ([ANXCamera](https
 
 I tried making some prototypes in [Unity Game Engine](https://unity.com/products/unity-engine) inspired from [Elite Dangerous](https://www.youtube.com/watch?v=FGVUptIPFYU), like an asymmetrical spaceship doing [6DoF](https://en.wikipedia.org/wiki/Six_degrees_of_freedom) movement
 
-{{< youtube FeJMFf_VEpM >}}
+https://www.youtube.com/watch?v=FeJMFf_VEpM
 
 * * *
 
 I dabbled on some realistic thruster based flight stabilization and guns
 
-{{< youtube Z20iBzdaR-s >}}
+https://www.youtube.com/watch?v=Z20iBzdaR-s
 
 * * *
 
 I destroyed some rocky rings with pointy defense canons (as seen in [The Expanse](https://www.youtube.com/watch?v=Sax5tURLTrw))
 
-{{< youtube AYD_qldCyuk >}}
+https://www.youtube.com/watch?v=AYD_qldCyuk
 
 * * *
 
 Got distracted and made something inspired from [Just Cause Grappling Hook](https://www.youtube.com/watch?v=FbMi6WAM2U4)
 
-{{< youtube i2ISpXY7XUM >}}
+https://www.youtube.com/watch?v=i2ISpXY7XUM
 
 Combined that with [Portal](https://www.youtube.com/watch?v=TluRVBhmf8w)
 
-{{< youtube XFQXQmoWAw8 >}}
+https://www.youtube.com/watch?v=XFQXQmoWAw8
 
 Broke the in-game reality (maybe it was just a bug with my code) (WARNING: strobing effect)
 
-{{< youtube iKAwJUplJDY >}}
+https://www.youtube.com/watch?v=iKAwJUplJDY
 
 (All above 3D Models made in [blender](https://www.blender.org/))
 
@@ -92,13 +92,13 @@ So I started working on it. I fleshed out the idea as below:
 
 I then started developing this in [Godot](https://godotengine.org/) because I read somewhere that Godot is a great engine for 2D game development and I also wanted to learn Godot, but dropped it and went back to Unity due to [weird physics decisions](https://github.com/godotengine/godot/issues/38646) taken by Godot. Within 2 weeks I had basic core loop ready using [Kenney Assets](https://www.kenney.nl/assets/space-shooter-redux) as below:
 
-{{< youtube OA3p9d7F2Lw >}}
+https://www.youtube.com/watch?v=OA3p9d7F2Lw
 
 Shared it few friends, few of them played it and liked it.
 
 And one even offered to create music for the game.
 
-![Mibris](/posts/anxracers-2-year-journey/images/1.Mib.png)
+![Mibris](./images/1.Mib.png)
 
   
 
@@ -109,14 +109,13 @@ Added an online leaderboard and a basic track-editor in a week and released a be
 The game server stored data in LiteDB (an embeddable NoSQL .NET DB)
 
 I also integrated a telegram bot to administrate the game server.
-![Telegram Bot](/posts/anxracers-2-year-journey/images/2.Bot.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQFrNYtCZ1h0Eg/article-inline_image-shrink_400_744/0/1703171841965?e=1711584000&v=beta&t=zwp_ViK559X6nCF95oR027CxiGDQnon-psln1Oqt3nk) -->
+![Telegram Bot](./images/2.Bot.png)
 
 Administrating the game server using telegram
 
 The game published had 3 tracks, 1 spaceship, 4 input modes and worldwide ranking leaderboards.
 
-{{< youtube JxewpnSHKN4 >}}
+https://www.youtube.com/watch?v=JxewpnSHKN4
 
 Note the Android 12's Material You inspired rounded corner UI.
 
@@ -124,14 +123,13 @@ Note the Android 12's Material You inspired rounded corner UI.
 
 5 days later a friend discovered an exploit
 
-![Timur](/posts/anxracers-2-year-journey/images/3.Exploit.jpg)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQFyqjzz-AI_gA/article-inline_image-shrink_400_744/0/1698682400340?e=1711584000&v=beta&t=-6ZWd4rf440wtAHpMQJkL1d80XJHrC-8wEs-YVxpIEo) -->
+![Timur](./images/3.Exploit.jpg)
 
 Speedrunners/Bug Exploiters when they discover time traveling.
 
 20 days later he discovers a way to modify tracks to finish them instantly
 
-{{< youtube TQ7ykk8eWFI >}}
+https://www.youtube.com/watch?v=TQ7ykk8eWFI
 
 It seemed people were putting serious effort into testing it. After this I added hash-based validation on spaceship and track data. Also moved the server from NoSQL based LiteDB to SQLite + Dapper ORM. (Due to some unresolved issues regarding DB [corruption](https://github.com/mbdavid/LiteDB/issues?q=is%3Aissue+is%3Aopen+corrupt+sort%3Acomments-desc) in LiteDB)
 
@@ -139,28 +137,27 @@ It seemed people were putting serious effort into testing it. After this I added
 
 N.B. Everyone needs friends who make memes
 
-![Meme](/posts/anxracers-2-year-journey/images/4.Meme.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQHJMhzYFj0cig/article-inline_image-shrink_1000_1488/0/1698683545834?e=1711584000&v=beta&t=wu7FXTIo_GSA42wGKdbeSo_4q8-SfLfwwHJHY1WneGc) -->
+![Meme](./images/4.Meme.png)
 
   
 
 No Trackmania inspired game is complete without a [press-forward track](https://www.youtube.com/watch?v=0QweZzejPcU).
 
-{{< youtube jv9DFLHRz7E >}}
+https://www.youtube.com/watch?v=jv9DFLHRz7E
 
 After fixing some bugs and a month of development, integrated first external sign-in mechanism
 
-{{< youtube wTeNX3VRKQQ >}}
+https://www.youtube.com/watch?v=wTeNX3VRKQQ
 
 Also added a Track Draw-er
 
-{{< youtube MKvsNJ629WM >}}
+https://www.youtube.com/watch?v=MKvsNJ629WM
 
 * * *
 
 In April 2022, made the first trailer for the game. (Using [Shotcut](https://shotcut.org/))
 
-{{< youtube bPrfHsL9NIQ >}}
+https://www.youtube.com/watch?v=bPrfHsL9NIQ
 
 * * *
 
@@ -168,19 +165,19 @@ In April 2022, made the first trailer for the game. (Using [Shotcut](https://sho
 
 and then Mod Support was added
 
-{{< youtube NnvMgWjAJ0Y >}}
+https://www.youtube.com/watch?v=NnvMgWjAJ0Y
 
 By this time the game was available as Open Beta in [Google Play Store](https://play.google.com/store/apps/details?id=com.aeonax.racers) and Early access in [Itch.io](http://Itch.io) (Itchio is like [Valve](https://en.wikipedia.org/wiki/Valve_Corporation)'s [Steam](https://en.wikipedia.org/wiki/Steam_(service)), but without an entry fee)
 
 Many people said by this time that game felt slow for a racing game. One of the players created a (uncontrollably) fast spaceship, using the spaceship creator as seen below:
 
-{{< youtube 78h9DZyaBl8 >}}
+https://www.youtube.com/watch?v=78h9DZyaBl8
 
 8 months after the start of the development, real-time multiplayer was added. I used reliable UDP library known as [LiteNetLib.](https://github.com/RevenantX/LiteNetLib) To save on server resources/cost, only 1 track+spaceship combination is available for real-time racing, as "Race of the Day" (changed weekly or bi-weekly, because why not), Everyone joins the same multiplayer session.
 
 Skip the below video to 8m:14s to see it in action.
 
-{{< youtube HCnqrg2mZ8s >}}
+https://www.youtube.com/watch?v=HCnqrg2mZ8s
 
 * * *
 
@@ -200,8 +197,7 @@ After this I had to reset the leaderboards, since previous timings had become in
 
 Then I implemented a [web-based spaceship painter](https://studios.aeonax.com/racers/skinner.html#eyJVc2VyRGlzcGxheU5hbWUiOiJBbm9uLTEwOTkiLCJVc2VySWQiOiIxZGVhZmFkZS1iMDFkLTUwZGEtYzBkZS1hYzFkMWNmYWNhZGUiLCJTaGlwSWQiOiIwMDAwMDAwMi1mMDBkLWZlZWQtYmVlNS1iYTUxYzViMGQxY2UiLCJTa2luSWQiOiIxZGVhZmFkZS0wOWFmLTQyNzUtYjU0My1lMjgxYjEwMDgyNzMifQ==), (The actual skin editor needs to be launched from inside the game)
 
-![Spaceship Skinner](/posts/anxracers-2-year-journey/images/5.Skinner.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQGPSzgC6DLp_g/article-inline_image-shrink_1000_1488/0/1698854846907?e=1711584000&v=beta&t=in5huUg85_R3DTaQTfKP48SEkPuh2eoMX51_Oa9VIVo) -->
+![Spaceship Skinner](./images/5.Skinner.png)
 
 Svg-Based Skin Editor
 
@@ -209,8 +205,7 @@ Svg-Based Skin Editor
 
 The Game was shown 2nd in New and Popular Racing Games category of Itchio on 21st Aug 2022.
 
-![Itchio Topper](/posts/anxracers-2-year-journey/images/6.Topper.jpg)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQEKywR4e5dWbQ/article-inline_image-shrink_400_744/0/1698855158773?e=1711584000&v=beta&t=LQbaGYjh8xx1-FLQSSHgX_eDE8wRfesHK7lkZlmr0M0) -->
+![Itchio Topper](./images/6.Topper.jpg)
 
   
 
@@ -220,7 +215,7 @@ To gather feedback from non-friends, I started peddling the game to twitch strea
 
 Shared 1K Replay Video on Trackmania Reddit Sub
 
-{{< youtube 5qVDyiuJ4uM >}}
+https://www.youtube.com/watch?v=5qVDyiuJ4uM
 
 Attracted attention of few pro-players from there, They still play the game.
 
@@ -228,18 +223,17 @@ Gathered a lot of feedback by talking with the players on reddit and discord.
 
 * * *
 
-{{< imgur "kC484bl" >}}
+[imgur: kC484bl](https://imgur.com/kC484bl)
 
 Players finally started learning the Flight Assist Off trick (Which didnt slow down the spaceships)
 
-{{< imgur "X8sj9Jm" >}}
+[imgur: X8sj9Jm](https://imgur.com/X8sj9Jm)
 
 * * *
 
 Around 10th September 2022, the game got 600th player's registration.
 
-![600th Registration](/posts/anxracers-2-year-journey/images/7.600th.jpg)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQEifx5pbt87dQ/article-inline_image-shrink_1000_1488/0/1698857485008?e=1711584000&v=beta&t=Di0sX6HF2xKvxY6pZt-6MzTssrAPUPictfWt4LyIeGM) -->
+![600th Registration](./images/7.600th.jpg)
 
   
 
@@ -247,11 +241,11 @@ Around 10th September 2022, the game got 600th player's registration.
 
 Then development slowed down for few weeks. And suddenly YouTube suggested me this.
 
-{{< youtube Dw3BZ6O_8LY >}}
+https://www.youtube.com/watch?v=Dw3BZ6O_8LY
 
 Went down the rabbit hole and made an OpenAI Gym environment for the game.
 
-{{< youtube QeKrhXZSOCw >}}
+https://www.youtube.com/watch?v=QeKrhXZSOCw
 
 Note: No AI was trained during the making of this video. I lack hardware capable of training any AI.
 
@@ -263,26 +257,23 @@ Went back to working on the fun part of the game.
 
 Created the iconic [A-01 Race track](https://www.youtube.com/playlist?list=PLpCJO5OcPMKNbMNG-B2gXgU2v3rAFJW1U) in my game.
 
-{{< youtube qoIWjOffPrU >}}
+https://www.youtube.com/watch?v=qoIWjOffPrU
 
 * * *
 
 Improved the Telegram bot, to have interactive buttons.
 
-![Bot Improvement 1](/posts/anxracers-2-year-journey/images/8.Bot.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQEG2o6JYAyRiA/article-inline_image-shrink_400_744/0/1703343223292?e=1711584000&v=beta&t=tE3Mzgtr3LQHmjtm3RLRGD1BkoyhgwriFrae5uqqo8E) -->
+![Bot Improvement 1](./images/8.Bot.png)
 
 Ability to publish/unpublish tracks on demand, as well as Set Race of the Day track.
 
-![Bot Improvement 2](/posts/anxracers-2-year-journey/images/9.Bot.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQFh3wMoW6XtyQ/article-inline_image-shrink_400_744/0/1703343312429?e=1711584000&v=beta&t=IbWTBJ9jBitl3TFV40ZenTDF0llJheFhVpTYQapdhHE) -->
+![Bot Improvement 2](./images/9.Bot.png)
 
 Same for spaceships
 
 Also added notifications to Discord
 
-![Discord FOMO](/posts/anxracers-2-year-journey/images/10.Disc.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQEcl3soa4uQLw/article-inline_image-shrink_400_744/0/1703342929488?e=1711584000&v=beta&t=H4gRhhPAKipvzzoZxjBUy5zptXksNzpOa100qx_ELRo) -->
+![Discord FOMO](./images/10.Disc.png)
 
 Competitive server members get notified about latest world records
 
@@ -290,7 +281,7 @@ Now that I was approaching almost an year of development (Xmas 2022), I started 
 
 Very soon an updated trailer was created using [Kdenlive](https://kdenlive.org/en/).
 
-{{< youtube 73iEXYpYHJ0 >}}
+https://www.youtube.com/watch?v=73iEXYpYHJ0
 
 * * *
 
@@ -298,10 +289,9 @@ Early 2023, Generative AIs were on the rise. After having multiple discussions w
 
 https://studios.aeonax.com/racers/
 
-
 Created an [Among Us](https://en.wikipedia.org/wiki/Among_Us) inspired track (on player request)
 
-{{< youtube cvHJ08XTI3k >}}
+https://www.youtube.com/watch?v=cvHJ08XTI3k
   
 
 And started a multi-month long UI overhaul project.
@@ -312,7 +302,7 @@ https://aeonax.itch.io/racers/devlog/520505/bundle-123-for-androidwindows-x64-ui
 
 In March 2023, the a track from the game was part of Mobile Speedrunning Competition'23 Round 3. Video below shows everyone's attempts on the same track.
 
-{{< youtube l5ZO5tDE39k >}}
+https://www.youtube.com/watch?v=l5ZO5tDE39k
 
 In July 2023, finished the entire UI overhaul,
 
@@ -334,27 +324,23 @@ The game published to iOS App Store just worked™
 
 On 21st Aug 2023, moved the game from open beta testing to production release on Google Play Store. On that day Google sent around 30 new users to the game, and we crossed total 1600 player registrations in-game
 
-![1600th Registration](/posts/anxracers-2-year-journey/images/11.1600th.jpg)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQFekdMWMKjCXQ/article-inline_image-shrink_400_744/0/1702658560909?e=1711584000&v=beta&t=Sp8tLOyF_nVNcXJ-fuQfAL-KHNsCDSTMkZZK8Qet9O0) -->
+![1600th Registration](./images/11.1600th.jpg)
 
 Captured on the day the game went into production on Google Play Store, note the peak at the end.
 
 On 27th Aug 2023, clicked the big green "Publish Now" button on steam
 
-![Steam Release Button](/posts/anxracers-2-year-journey/images/12.Steam.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQGmJaeBSN8p1Q/article-inline_image-shrink_1000_1488/0/1702659297529?e=1711584000&v=beta&t=IYtMyWWZVfkFdZB7MQWeyD2kOXLxVpClvsEPO7J0f74) -->
+![Steam Release Button](./images/12.Steam.png)
 
 Many indie game projects never reach this stage.
 
 One thing of note, once you release the game on Steam, You receive many mails from allegedly in-active streamers saying, that want to start streaming again, and find your game perfect to start streaming again. They want at least 2 steam keys, so that they can play the game with their best friend on the stream. You can safely ignore this emails/spam them back broken keys or (1 working and 1 broken for maximum damage).
 
-![Spam 1](/posts/anxracers-2-year-journey/images/13.Spam.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQFQZy5NfKFVOQ/article-inline_image-shrink_400_744/0/1704218157822?e=1711584000&v=beta&t=trLAtdu2FG8iV1yQ6QcKf4uKqca_N9LJEihMlRrtQ58) -->
+![Spam 1](./images/13.Spam.png)
 
 Nothing was whispered on Twitch. It doesn't matter coz this imposters don't have access to this twitch accounts.
 
-![Spam 2](/posts/anxracers-2-year-journey/images/14.Spam.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQF-hX0bVxALUA/article-inline_image-shrink_400_744/0/1704218361738?e=1711584000&v=beta&t=H5-q6gd8EmylschbYglbTkGS9l_USDa7frjBKBM2eK4) -->
+![Spam 2](./images/14.Spam.png)
 
 Again no keys were sent from my side. They don't complain about it either.
 
@@ -377,14 +363,13 @@ The game runs on Windows PC and Xbox, Linux, MacOS, iOS (iPhones and iPads) and 
 
 Around the same time I created the current trailer of the game in blender.
 
-{{< youtube uOooOg8rD1s >}}
+https://www.youtube.com/watch?v=uOooOg8rD1s
 
 Post release continued on fixing bugs and adding few features.
 
 A notable one, [Medals were added](https://store.steampowered.com/news/app/2196780?emclan=103582791472905212&emgid=5562564282369664332), since I got many requests for this. Players wanted a sense of achievement when they put in some effort. It shouldn't be necessary to be in top 3 world wide. Good enough time from good enough effort should be rewarded.
 
-![Medals](/posts/anxracers-2-year-journey/images/15.Medals.jpg)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQFO7fxRwMIcqA/article-inline_image-shrink_400_744/0/1703337585983?e=1711584000&v=beta&t=PFoxViCMRt6cWjztek6h0i0KxwnPele6oQLT5s8qOlI) -->
+![Medals](./images/15.Medals.jpg)
 
   
 
@@ -399,39 +384,32 @@ I learnt a lot while working on this game, like 3D Modelling and [Video Editing]
 
 Some numbers/charts from my own self-implemented analytics are shown below as well as observations if any (Screenshots from [Metabase](https://www.metabase.com/) connected to my game server):
 
-![9000th Registration](/posts/anxracers-2-year-journey/images/16.9000th.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQFow3xYzQzYBg/article-inline_image-shrink_400_744/0/1703440337074?e=1711584000&v=beta&t=aeKsvNE2lvltqVjDj-ZAdFn__iZB6fc0jUvpU5X4Zq0) -->
+![9000th Registration](./images/16.9000th.png)
 
 Reached 9K Total Registrations on Christmas Eve of 2023. The steeper climb started after Google Play Production Release.
 
   
-![Trivia Anonymoux](/posts/anxracers-2-year-journey/images/17.Trivia.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQHywy6FjPFJPQ/article-inline_image-shrink_400_744/0/1703440562608?e=1711584000&v=beta&t=lBwt1Z3WCWfQCxGAvrZ8oGxjJejDDy7V5XxiPnlPNZQ) -->
+![Trivia Anonymoux](./images/17.Trivia.png)
 
 Good to see people caring about their privacy. (Or they are just lazy to fill the registration details)
 
-
-![Trivia Devices](/posts/anxracers-2-year-journey/images/18.Trivia.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQFKCcLsBsFZIQ/article-inline_image-shrink_1000_1488/0/1703339534854?e=1711584000&v=beta&t=jaA0RQUIB-dDb7R9FAt8KqRppqAF0JyZYvglzY1VbvE) -->
+![Trivia Devices](./images/18.Trivia.png)
 
 Android TVs and Set-Top boxes seems to be in serious need of more games like mine
 
   
 
-![Trivia Countries](/posts/anxracers-2-year-journey/images/19.Trivia.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQF60_P-qEmj2g/article-inline_image-shrink_1000_1488/0/1703340120347?e=1711584000&v=beta&t=YzxqIDzm5PHnhISYmSMHbxxVm-AlWYAWFppTrxZA2F0) -->
+![Trivia Countries](./images/19.Trivia.png)
 
 I have no idea why the game is so famous in Vietnam. I guess they have lots of Android TVs there, and they like a free game.
 
   
-![Trivia Ships](/posts/anxracers-2-year-journey/images/20.Trivia.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQGnWR08cPe06A/article-inline_image-shrink_400_744/0/1703341465941?e=1711584000&v=beta&t=EGAi9Sil2CkOCqkxEBTWcE9vjd6a25fsjoa5mMlWrnM) -->
+![Trivia Ships](./images/20.Trivia.png)
 
 Players liked to race in the meme spaceship (HyperBoi) more than the slower official spaceships
 
   
-![Trivia Events](/posts/anxracers-2-year-journey/images/21.Trivia.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQEEEiMOIGAr0g/article-inline_image-shrink_400_744/0/1703342080616?e=1711584000&v=beta&t=kazK-1ZJWosbs9wZldxgw3EicrCVAFrMJ2pso0iVAlw) -->
+![Trivia Events](./images/21.Trivia.png)
 
 The above chart exposes a lots of trivia.
 
@@ -488,6 +466,5 @@ Get/Try the game here: [https://studios.aeonax.com/racers/](https://studios.aeon
 
 Credits from the game:
 
-![Credits](/posts/anxracers-2-year-journey/images/22.Credits.png)
-<!-- ![](https://media.licdn.com/dms/image/D4D12AQHyzkCJxathlQ/article-inline_image-shrink_1500_2232/0/1704219110182?e=1711584000&v=beta&t=h55AcfJz6dsytsCWEMxUFgHiwBVizD5EVnAhZE8SpyA) -->
+![Credits](./images/22.Credits.png)
 

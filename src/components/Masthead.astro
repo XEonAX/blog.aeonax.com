@@ -1,0 +1,51 @@
+---
+const path = Astro.url.pathname;
+const isWriting = path.startsWith('/posts');
+---
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="/">
+      <span>AEonAX</span>
+      <span class="wordmark-sub">blog</span>
+    </a>
+    <nav class="nav" aria-label="Site">
+      <a href="/posts/" aria-current={isWriting ? 'page' : undefined}>Writing</a>
+      <a href="/index.xml">RSS</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch colour theme">
+        <span data-theme-label>◐</span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<script is:inline>
+  (() => {
+    const root = document.documentElement;
+    const button = document.querySelector('[data-theme-toggle]');
+    const label = document.querySelector('[data-theme-label]');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+
+    const current = () =>
+      root.dataset.theme || (prefersDark.matches ? 'dark' : 'light');
+
+    const paint = () => {
+      if (label) label.textContent = current() === 'dark' ? '☾' : '☀';
+    };
+
+    button?.addEventListener('click', () => {
+      const next = current() === 'dark' ? 'light' : 'dark';
+      root.dataset.theme = next;
+      try {
+        localStorage.setItem('theme', next);
+      } catch {}
+      paint();
+    });
+
+    prefersDark.addEventListener('change', () => {
+      if (!root.dataset.theme) paint();
+    });
+
+    paint();
+  })();
+</script>
