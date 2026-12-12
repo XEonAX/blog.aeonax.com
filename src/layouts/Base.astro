@@ -19,6 +19,11 @@ interface Props {
 const { title, description = SITE.description, image, imageAlt, imageSize, noindex, article, jsonLd } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? SITE.url);
 const ogImage = new URL(image ?? defaultOg.src, Astro.site ?? SITE.url).href;
+const twitterHandle = SITE.social
+  .find((item) => item.name === 'X')
+  ?.url.split('/')
+  .filter(Boolean)
+  .pop();
 const pageTitle = Astro.url.pathname === '/' ? `${SITE.title} — ${SITE.tagline}` : `${title} — ${SITE.title}`;
 ---
 
@@ -47,6 +52,8 @@ const pageTitle = Astro.url.pathname === '/' ? `${SITE.title} — ${SITE.tagline
     {article && <meta property="article:published_time" content={article.published.toISOString()} />}
     {article?.modified && <meta property="article:modified_time" content={article.modified.toISOString()} />}
     <meta name="twitter:card" content="summary_large_image" />
+    {twitterHandle && <meta name="twitter:site" content={`@${twitterHandle}`} />}
+    {twitterHandle && <meta name="twitter:creator" content={`@${twitterHandle}`} />}
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
