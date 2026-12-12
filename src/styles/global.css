@@ -44,8 +44,9 @@
   --ink-2: #4a4f55;
   --ink-3: #6a6f75;
   --rule: #e2e2df;
-  --accent: #0a6c7b;
-  --accent-ink: #085c69;
+  /* sampled from the neon in the brand mark: warm orange, hue 15° */
+  --accent: #f35824;
+  --accent-ink: #b23a0a;
 
   --serif: "Plex Serif", Georgia, serif;
   --mono: "Plex Mono", ui-monospace, Menlo, monospace;
@@ -64,8 +65,8 @@
     --ink-2: #b0b4b8;
     --ink-3: #8b9095;
     --rule: #2b2e31;
-    --accent: #6fd4e2;
-    --accent-ink: #94e2ec;
+    --accent: #ff7a45;
+    --accent-ink: #ff8a5c;
   }
 }
 
@@ -76,8 +77,8 @@
   --ink-2: #b0b4b8;
   --ink-3: #8b9095;
   --rule: #2b2e31;
-  --accent: #6fd4e2;
-  --accent-ink: #94e2ec;
+  --accent: #ff7a45;
+  --accent-ink: #ff8a5c;
 }
 
 /* -- reset ---------------------------------------------------------------- */
