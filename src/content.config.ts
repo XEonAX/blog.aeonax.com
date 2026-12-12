@@ -17,7 +17,8 @@ const posts = defineCollection({
   schema: ({ image }) =>
     z.object({
       title: z.string(),
-      description: z.string(),
+      description: z.string().optional(),
+      subtitle: z.string().optional(),
       slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'slug must be lowercase words separated by dashes'),
       pubDate: z.coerce.date(),
       updated: z.coerce.date().optional(),

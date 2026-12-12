@@ -17,11 +17,12 @@ interface Props {
 const { post } = Astro.props;
 const { Content } = await render(post);
 const cover = post.data.cover;
+const description = post.data.description ?? post.data.subtitle ?? '';
 ---
 
 <Base
   title={post.data.title}
-  description={post.data.description}
+  description={description}
   image={cover?.src}
   article={{ published: post.data.pubDate, modified: post.data.updated }}
 >
@@ -32,6 +33,7 @@ const cover = post.data.cover;
         <span><time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time></span>
         <span>{readingTime(post.body)} min read</span>
       </p>
+      {post.data.subtitle && <p class="standfirst">{post.data.subtitle}</p>}
     </header>
 
     {cover && (

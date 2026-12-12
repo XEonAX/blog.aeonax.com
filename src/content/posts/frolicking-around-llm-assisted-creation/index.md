@@ -1,7 +1,6 @@
 ---
 title: Frolicking around with LLM assisted creation
-# agent-written summary; replace with a line by the author
-description: A year of building with LLMs, and the unease of not knowing your own codebase.
+subtitle: Everyone seems to be putting something or the other on LinkedIn. Here is my article, written manually (Like the olden times)
 slug: frolicking-around-llm-assisted-creation
 pubDate: 2026-05-01T08:34:36+05:30
 cover: ./cover.png

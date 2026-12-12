@@ -28,7 +28,7 @@ const { posts } = Astro.props;
         )}
         <span class="body">
           <span class="title">{post.data.title}</span>
-          <span class="desc">{post.data.description}</span>
+          <span class="desc">{post.data.description ?? post.data.subtitle}</span>
         </span>
         <time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time>
       </a>

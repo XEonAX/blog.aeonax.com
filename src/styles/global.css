@@ -464,6 +464,12 @@ a:hover {
   margin: 0 0.5rem;
 }
 
+.standfirst {
+  margin-top: 0.9rem;
+  max-width: 56ch;
+  color: var(--ink-2);
+}
+
 /* -- header image --------------------------------------------------------- */
 
 .post-cover {

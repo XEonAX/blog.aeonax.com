@@ -14,7 +14,7 @@ export async function buildFeed(context: APIContext) {
     site: context.site ?? SITE.url,
     items: posts.map((post) => ({
       title: post.data.title,
-      description: post.data.description,
+      description: post.data.description ?? post.data.subtitle ?? '',
       pubDate: post.data.pubDate,
       link: `/posts/${post.data.slug}/`,
     })),

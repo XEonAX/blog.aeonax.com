@@ -1,7 +1,6 @@
 ---
 title: Attempts at Machine Learning
-# agent-written summary; replace with a line by the author
-description: Teaching a four-wheeled bot to flip itself over, one reward function at a time.
+subtitle: I made an AI do flips in a 4-wheeled bot
 slug: attempts-at-machine-learning
 pubDate: 2020-07-17T02:07:37+05:30
 cover: ./cover.webp

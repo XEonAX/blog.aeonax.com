@@ -21,11 +21,14 @@ const flag = (name, fallback = null) => {
 };
 
 if (!input) {
-  console.error('usage: node scripts/import-article.mjs <file.html|url> [--slug slug] [--out dir]');
+  console.error('usage: node scripts/import-article.mjs <file.html|url> [--slug slug] [--subtitle text] [--out dir]');
   process.exit(1);
 }
 
 const outRoot = flag('out', 'src/content/posts');
+// LinkedIn's subtitle does not survive into the saved page HTML, so it has to
+// be passed by hand: --subtitle "the line under the title"
+const subtitle = flag('subtitle');
 
 // LinkedIn slugs that differ from the slug this blog publishes under.
 const INTERNAL_ALIASES = {
@@ -303,7 +306,7 @@ const description = flag(
 const frontMatter = [
   '---',
   `title: ${title}`,
-  `description: ${description}`,
+  ...(subtitle ? [`subtitle: ${subtitle}`] : [`description: ${description}`]),
   `slug: ${slug}`,
   `pubDate: ${toKolkata(dateIso)}`,
   ...(coverLine ? [coverLine] : []),
@@ -315,7 +318,7 @@ await writeFile(join(dir, 'index.md'), `${frontMatter}\n\n${blocks.join('\n\n')}
 
 console.log(
   JSON.stringify(
-    { slug, title, date: toKolkata(dateIso), images: imageCount, embeds: embedCache.size, blocks: blocks.length },
+    { slug, title, subtitle: subtitle ?? null, date: toKolkata(dateIso), images: imageCount, embeds: embedCache.size, blocks: blocks.length },
     null,
     2,
   ),

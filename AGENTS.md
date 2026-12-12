@@ -20,7 +20,8 @@ by `src/content.config.ts`; a bad field fails the build with the field name.
 ```yaml
 ---
 title: Attempts at Machine Learning
-description: One sentence, used for meta tags, RSS and the index.
+subtitle: The line the author wrote under the title (shown on the post page)
+description: Optional meta summary for search, RSS and the list; falls back to subtitle.
 slug: attempts-at-machine-learning   # the public URL, permanent
 pubDate: 2020-07-17T02:07:37+05:30
 cover: ./cover.webp                  # optional; the post header image, also og:image
@@ -32,6 +33,8 @@ draft: false                          # optional, defaults to false
 
 Rules:
 
+- `subtitle` is the author's words — never invent one. If a post has no
+  subtitle, omit it; the page simply shows the title.
 - **Never change an existing `slug`.** Links and search results depend on it.
 - `slug` must be lowercase words separated by dashes.
 - Folder names are free-form; the URL comes from `slug`, not the folder.
