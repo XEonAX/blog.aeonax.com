@@ -7,7 +7,6 @@
 // The output is a draft: read it, fix captions and the description, build.
 import { parse } from 'node-html-parser';
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
-import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 
 const UA =
@@ -45,7 +44,6 @@ const pick = (selector, attr = null) => {
   return node ? (attr ? node.getAttribute(attr) : node.text) : null;
 };
 
-const canonical = pick('link[rel="canonical"]', 'href') ?? '';
 // LinkedIn slugs end in an author handle and a hash; pass the published slug
 // explicitly rather than guessing at it.
 const slug = flag('slug');
