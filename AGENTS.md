@@ -84,16 +84,28 @@ A link card is the same shape, with a non-YouTube href:
 pnpm link-card https://example.com/thing --slug my-post --name thing
 ```
 
-That records the link's Open Graph title, description and domain in
-`src/data/previews.json` and copies its image into the post. Then write:
+That fetches the page's Twitter/Open Graph title, description, site name and
+image into `src/data/previews.json`, and copies the image into the post. Then
+write:
 
 ```md
 [![](./images/card-thing.png)](https://example.com/thing)
 ```
 
-`src/lib/rehype-link-card.mjs` renders it as a card; a URL without an entry in
-`previews.json` stays a plain image link, and the build never fetches previews
-itself — `pnpm link-card` is the only step that touches the network.
+`src/lib/rehype-link-card.mjs` renders it; a URL without an entry stays a plain
+image link, and the build itself never fetches anything.
+
+**Fetching is the happy path, not the rule.** When the page's metadata is poor
+the fetcher says so ("needs a hand: …"), and the card should be written from
+reading the page instead:
+
+```bash
+pnpm link-card <url> --slug <post> --name <base> \
+  --title "Cyberpunk 2077" --description "…" --site "Steam" --image path/to/image.png
+```
+
+Curated entries are kept — re-running without `--force` skips a URL that is
+already in `previews.json`.
 
 `pnpm videos` fills in missing posters and rewrites bare YouTube links into that
 form, so write the plain link and run it:
