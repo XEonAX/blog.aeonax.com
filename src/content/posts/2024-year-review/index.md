@@ -1,5 +1,6 @@
 ---
 title: 2024, A Year in Review
+# agent-written summary; replace with a line by the author
 description: Work, campus drives, three side projects, and a game still running.
 slug: 2024-year-review
 pubDate: 2024-12-31T17:38:09+05:30

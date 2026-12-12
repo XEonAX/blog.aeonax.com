@@ -1,5 +1,6 @@
 ---
 title: Deaf agents can see sounds
+# agent-written summary; replace with a line by the author
 description: A text-only model, a spectrogram, and a rail-gun sound effect that needed its alarm removed.
 slug: deaf-agents-can-see-sounds
 pubDate: 2026-10-19T23:57:59+05:30

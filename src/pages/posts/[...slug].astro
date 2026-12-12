@@ -32,7 +32,6 @@ const cover = post.data.cover;
         <span><time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time></span>
         <span>{readingTime(post.body)} min read</span>
       </p>
-      <p class="standfirst">{post.data.description}</p>
     </header>
 
     {cover && (
