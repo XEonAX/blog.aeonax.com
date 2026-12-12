@@ -15,7 +15,6 @@ interface Props {
 
 const { post } = Astro.props;
 const { Content } = await render(post);
-const minutes = readingTime(post.body);
 const cover = post.data.cover;
 ---
 
@@ -26,24 +25,22 @@ const cover = post.data.cover;
   article={{ published: post.data.pubDate, modified: post.data.updated }}
 >
   <article class="post">
-    <header class="post-head">
-      <p class="eyebrow">
-        <time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time>
-        <span class="sep">/</span>
-        <span>{minutes} min read</span>
-      </p>
+    <header class="post-header">
       <h1>{post.data.title}</h1>
+      <p class="post-meta">
+        <span><time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time></span>
+        <span>{readingTime(post.body)} min read</span>
+      </p>
       <p class="standfirst">{post.data.description}</p>
     </header>
 
     <div class="prose">
       <Content />
-      <p class="endmark" aria-hidden="true"></p>
     </div>
 
     <footer class="post-footer">
-      <a class="backlink" href="/posts/">← All writing</a>
-      <a class="backlink" href="/index.xml">Subscribe</a>
+      <a href="/posts/">All posts</a>
+      <a href="/index.xml">RSS</a>
     </footer>
   </article>
 </Base>

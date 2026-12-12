@@ -8,13 +8,9 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
 );
 ---
 
-<Base title="Writing" description="Every post on the blog, newest first.">
-  <section class="post" style="padding-top: clamp(2.5rem, 5vw, 3.75rem)">
-    <div class="post-head">
-      <p class="eyebrow">Archive <span class="sep">/</span> {String(posts.length).padStart(2, '0')} entries</p>
-      <h1>Writing</h1>
-      <p class="standfirst">Everything published so far, newest first.</p>
-    </div>
-    <PostList posts={posts} />
-  </section>
+<Base title="Posts" description="Everything published on the blog, newest first.">
+  <header class="post-header">
+    <h1>Posts</h1>
+  </header>
+  <PostList posts={posts} />
 </Base>

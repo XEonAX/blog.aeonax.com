@@ -5,19 +5,16 @@ const year = new Date().getFullYear();
 
 <footer class="site-footer">
   <div class="footer-inner">
-    <div>
-      © {year} {SITE.author} <span aria-hidden="true">·</span>
-      <a href="/index.xml">RSS</a>
-    </div>
-    <div>
+    <span>© {year} {SITE.author}</span>
+    <span>
       {SITE.social.map((item, index) => (
-        <span>
+        <>
           {index > 0 && <span aria-hidden="true"> · </span>}
           <a href={item.url} rel="me noreferrer">{item.name}</a>
-        </span>
+        </>
       ))}
       <span aria-hidden="true"> · </span>
-      Built with Astro
-    </div>
+      <a href="/index.xml">RSS</a>
+    </span>
   </div>
 </footer>

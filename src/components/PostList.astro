@@ -1,5 +1,5 @@
 ---
-import { formatLedgerDate, readingTime } from '../lib/site';
+import { formatDate } from '../lib/site';
 import type { CollectionEntry } from 'astro:content';
 
 interface Props {
@@ -9,20 +9,14 @@ interface Props {
 const { posts } = Astro.props;
 ---
 
-<ol class="ledger">
-  {posts.map((post, index) => (
+<ul class="posts">
+  {posts.map((post) => (
     <li>
       <a href={`/posts/${post.data.slug}/`}>
-        <span class="index">{String(index + 1).padStart(2, '0')}</span>
-        <span class="main">
-          <span class="title">{post.data.title}</span>
-          <span class="desc">{post.data.description}</span>
-        </span>
-        <span class="meta">
-          <time datetime={post.data.pubDate.toISOString()}>{formatLedgerDate(post.data.pubDate)}</time>
-          <span>{readingTime(post.body)} min</span>
-        </span>
+        <span class="title">{post.data.title}</span>
+        <span class="desc">{post.data.description}</span>
+        <time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time>
       </a>
     </li>
   ))}
-</ol>
+</ul>

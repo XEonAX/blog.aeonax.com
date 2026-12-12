@@ -13,24 +13,11 @@ export const SITE = {
 
 export function formatDate(date: Date) {
   return new Intl.DateTimeFormat('en-GB', {
-    day: '2-digit',
+    day: 'numeric',
     month: 'short',
     year: 'numeric',
     timeZone: 'Asia/Kolkata',
-  })
-    .format(date)
-    .toUpperCase();
-}
-
-export function formatLedgerDate(date: Date) {
-  const parts = new Intl.DateTimeFormat('en-CA', {
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-    timeZone: 'Asia/Kolkata',
-  }).formatToParts(date);
-  const get = (type: string) => parts.find((part) => part.type === type)?.value ?? '';
-  return `${get('year')}.${get('month')}.${get('day')}`;
+  }).format(date);
 }
 
 export function readingTime(body: string | undefined) {

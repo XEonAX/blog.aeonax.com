@@ -9,41 +9,25 @@ import { SITE } from '../lib/site';
 const posts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
-
-const sheetCount = String(posts.length).padStart(2, '0');
-const since = posts.length ? Math.min(...posts.map((post) => post.data.pubDate.getFullYear())) : new Date().getFullYear();
 ---
 
 <Base title={SITE.title} description={SITE.description}>
   <section class="intro">
     <div>
-      <p class="eyebrow">Index <span class="sep">/</span> {sheetCount} sheets <span class="sep">/</span> rev {new Date().getFullYear()}</p>
       <h1>{SITE.tagline}</h1>
-      <p class="lede">{SITE.description}</p>
+      <p>{SITE.description}</p>
     </div>
-    <figure class="titleblock">
-      <Image
-        src={avatar}
-        alt="Portrait of Sumant Vanage"
-        widths={[160, 240, 320]}
-        sizes="(max-width: 46rem) 5.5rem, 12.5rem"
-        loading="eager"
-        fetchpriority="high"
-        quality={84}
-      />
-      <dl>
-        <div class="row"><dt>Sheets</dt><dd>{sheetCount}</dd></div>
-        <div class="row"><dt>Since</dt><dd>{since}</dd></div>
-        <div class="row"><dt>Feed</dt><dd><a href="/index.xml">XML</a></dd></div>
-      </dl>
-    </figure>
+    <Image
+      src={avatar}
+      alt="Sumant Vanage"
+      class="avatar"
+      widths={[144, 216, 288]}
+      sizes="(max-width: 40rem) 6rem, 9rem"
+      loading="eager"
+      fetchpriority="high"
+      quality={84}
+    />
   </section>
 
-  <section>
-    <div class="section-head">
-      <h2>Writing</h2>
-      <span class="mono">Newest first</span>
-    </div>
-    <PostList posts={posts} />
-  </section>
+  <PostList posts={posts} />
 </Base>
