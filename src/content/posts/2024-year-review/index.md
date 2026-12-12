@@ -46,7 +46,7 @@ A stock screener, because his workflow based on google sheets and python was too
 
 So I made this over a period of 2 months. Its based on awesome UI Kit from https://tabler.io/
 
-[ANXStonks](https://stonks.aeonax.com:8443/)
+[ANXStonks](https://stonks.aeonax.com/)
 
 This is how it looks inside. Made using tabler, datatables, handlebars and vite for the frontend, .NET Core, dapper and sqlite on the backend.
 
