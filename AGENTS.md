@@ -12,6 +12,11 @@ pnpm verify         # astro check + legacy URL check + internal link check
 If Markdown or image edits don't appear in `dist/`, clear both caches:
 `rm -rf .astro node_modules/.astro` and rebuild.
 
+Never delete `.astro` while `pnpm dev` is running — it breaks the server's
+content-assets module and `image()` silently starts resolving to nothing
+(new covers stop appearing, with only a `/_image/` 4xx in the log). Stop the
+server, clear the caches, then start it again.
+
 ## Content contract
 
 Posts live in `src/content/posts/<folder>/index.md`. Front matter is validated
