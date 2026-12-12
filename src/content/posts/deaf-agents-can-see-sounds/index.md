@@ -17,7 +17,7 @@ While I was trying (2nd attempt after almost 5 years) to replicate a game poc fr
 
 I went exploring for some nice sound effects for the rail-gun. I found a nice epic sounding effect
 
-[Plasma cannon at the space station — newlocknew (Freesound)](https://freesound.org/people/newlocknew/sounds/565451/)
+[![](./images/card-freesound.png)](https://freesound.org/people/newlocknew/sounds/565451/)
 
 But it had an alarm/claxon sound ringing as part of the charging sequence. I was wondering if I could somehow find one without the alarm loop. There wasn't any sfx from same creator without this ringing sound.
 
