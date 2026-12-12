@@ -178,3 +178,7 @@ timezone correctly (the owner is in Asia/Kolkata).
 - Don't add a component for a one-off embed; extend the rehype plugins instead.
 - Don't rewrite `global.css` wholesale; tune tokens.
 - Don't commit `dist/`, `.astro/` or `node_modules/`.
+- Don't prune or rewrite a link because it stopped working. A published post is
+  a record of its time — the ANXRacers store list still points at the App Store
+  listing that existed in 2023. Fix links that were wrong when written; leave
+  links the world broke.
