@@ -1,6 +1,4 @@
 ---
-import { Image } from 'astro:assets';
-import avatar from '../images/avatar.webp';
 import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
 import { getCollection } from 'astro:content';
@@ -13,20 +11,8 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
 
 <Base title={SITE.title} description={SITE.description}>
   <section class="intro">
-    <div>
-      <h1>{SITE.tagline}</h1>
-      <p>{SITE.description}</p>
-    </div>
-    <Image
-      src={avatar}
-      alt="Sumant Vanage"
-      class="avatar"
-      widths={[144, 216, 288]}
-      sizes="(max-width: 40rem) 6rem, 9rem"
-      loading="eager"
-      fetchpriority="high"
-      quality={84}
-    />
+    <h1>{SITE.tagline}</h1>
+    <p>{SITE.description}</p>
   </section>
 
   <PostList posts={posts} />

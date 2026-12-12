@@ -1,11 +1,24 @@
 ---
+import { Image } from 'astro:assets';
+import avatar from '../images/avatar.webp';
+
 const path = Astro.url.pathname;
 const isPosts = path.startsWith('/posts');
 ---
 
 <header class="masthead">
   <div class="masthead-inner">
-    <a class="wordmark" href="/">AEonAX</a>
+    <a class="wordmark" href="/">
+      <Image
+        src={avatar}
+        alt=""
+        widths={[28, 56]}
+        sizes="1.75rem"
+        loading="eager"
+        quality={82}
+      />
+      <span>AEonAX</span>
+    </a>
     <nav class="nav" aria-label="Site">
       <a href="/posts/" aria-current={isPosts ? 'page' : undefined}>Posts</a>
       <a href="/index.xml">RSS</a>
@@ -27,7 +40,6 @@ const isPosts = path.startsWith('/posts');
     const root = document.documentElement;
     const button = document.querySelector('[data-theme-toggle]');
     const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
-
     const current = () => root.dataset.theme || (prefersDark.matches ? 'dark' : 'light');
 
     button?.addEventListener('click', () => {
