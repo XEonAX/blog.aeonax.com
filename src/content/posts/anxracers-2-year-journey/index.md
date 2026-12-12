@@ -24,33 +24,33 @@ In early 2021, after my previous 2 year long personal project ([ANXCamera](https
 
 I tried making some prototypes in [Unity Game Engine](https://unity.com/products/unity-engine) inspired from [Elite Dangerous](https://www.youtube.com/watch?v=FGVUptIPFYU), like an asymmetrical spaceship doing [6DoF](https://en.wikipedia.org/wiki/Six_degrees_of_freedom) movement
 
-[![Video](../../../images/videos/FeJMFf_VEpM.jpg)](https://www.youtube.com/watch?v=FeJMFf_VEpM)
+[![](../../../images/videos/FeJMFf_VEpM.jpg)](https://www.youtube.com/watch?v=FeJMFf_VEpM)
 
 * * *
 
 I dabbled on some realistic thruster based flight stabilization and guns
 
-[![Video](../../../images/videos/Z20iBzdaR-s.jpg)](https://www.youtube.com/watch?v=Z20iBzdaR-s)
+[![](../../../images/videos/Z20iBzdaR-s.jpg)](https://www.youtube.com/watch?v=Z20iBzdaR-s)
 
 * * *
 
 I destroyed some rocky rings with pointy defense canons (as seen in [The Expanse](https://www.youtube.com/watch?v=Sax5tURLTrw))
 
-[![Video](../../../images/videos/AYD_qldCyuk.jpg)](https://www.youtube.com/watch?v=AYD_qldCyuk)
+[![](../../../images/videos/AYD_qldCyuk.jpg)](https://www.youtube.com/watch?v=AYD_qldCyuk)
 
 * * *
 
 Got distracted and made something inspired from [Just Cause Grappling Hook](https://www.youtube.com/watch?v=FbMi6WAM2U4)
 
-[![Video](../../../images/videos/i2ISpXY7XUM.jpg)](https://www.youtube.com/watch?v=i2ISpXY7XUM)
+[![](../../../images/videos/i2ISpXY7XUM.jpg)](https://www.youtube.com/watch?v=i2ISpXY7XUM)
 
 Combined that with [Portal](https://www.youtube.com/watch?v=TluRVBhmf8w)
 
-[![Video](../../../images/videos/XFQXQmoWAw8.jpg)](https://www.youtube.com/watch?v=XFQXQmoWAw8)
+[![](../../../images/videos/XFQXQmoWAw8.jpg)](https://www.youtube.com/watch?v=XFQXQmoWAw8)
 
 Broke the in-game reality (maybe it was just a bug with my code) (WARNING: strobing effect)
 
-[![Video](../../../images/videos/iKAwJUplJDY.jpg)](https://www.youtube.com/watch?v=iKAwJUplJDY)
+[![](../../../images/videos/iKAwJUplJDY.jpg)](https://www.youtube.com/watch?v=iKAwJUplJDY)
 
 (All above 3D Models made in [blender](https://www.blender.org/))
 
@@ -92,7 +92,7 @@ So I started working on it. I fleshed out the idea as below:
 
 I then started developing this in [Godot](https://godotengine.org/) because I read somewhere that Godot is a great engine for 2D game development and I also wanted to learn Godot, but dropped it and went back to Unity due to [weird physics decisions](https://github.com/godotengine/godot/issues/38646) taken by Godot. Within 2 weeks I had basic core loop ready using [Kenney Assets](https://www.kenney.nl/assets/space-shooter-redux) as below:
 
-[![Video](../../../images/videos/OA3p9d7F2Lw.jpg)](https://www.youtube.com/watch?v=OA3p9d7F2Lw)
+[![](../../../images/videos/OA3p9d7F2Lw.jpg)](https://www.youtube.com/watch?v=OA3p9d7F2Lw)
 
 Shared it few friends, few of them played it and liked it.
 
@@ -115,7 +115,7 @@ Administrating the game server using telegram
 
 The game published had 3 tracks, 1 spaceship, 4 input modes and worldwide ranking leaderboards.
 
-[![Video](../../../images/videos/JxewpnSHKN4.jpg)](https://www.youtube.com/watch?v=JxewpnSHKN4)
+[![](../../../images/videos/JxewpnSHKN4.jpg)](https://www.youtube.com/watch?v=JxewpnSHKN4)
 
 Note the Android 12's Material You inspired rounded corner UI.
 
@@ -129,7 +129,7 @@ Speedrunners/Bug Exploiters when they discover time traveling.
 
 20 days later he discovers a way to modify tracks to finish them instantly
 
-[![Video](../../../images/videos/TQ7ykk8eWFI.jpg)](https://www.youtube.com/watch?v=TQ7ykk8eWFI)
+[![](../../../images/videos/TQ7ykk8eWFI.jpg)](https://www.youtube.com/watch?v=TQ7ykk8eWFI)
 
 It seemed people were putting serious effort into testing it. After this I added hash-based validation on spaceship and track data. Also moved the server from NoSQL based LiteDB to SQLite + Dapper ORM. (Due to some unresolved issues regarding DB [corruption](https://github.com/mbdavid/LiteDB/issues?q=is%3Aissue+is%3Aopen+corrupt+sort%3Acomments-desc) in LiteDB)
 
@@ -143,21 +143,21 @@ N.B. Everyone needs friends who make memes
 
 No Trackmania inspired game is complete without a [press-forward track](https://www.youtube.com/watch?v=0QweZzejPcU).
 
-[![Video](../../../images/videos/jv9DFLHRz7E.jpg)](https://www.youtube.com/watch?v=jv9DFLHRz7E)
+[![](../../../images/videos/jv9DFLHRz7E.jpg)](https://www.youtube.com/watch?v=jv9DFLHRz7E)
 
 After fixing some bugs and a month of development, integrated first external sign-in mechanism
 
-[![Video](../../../images/videos/wTeNX3VRKQQ.jpg)](https://www.youtube.com/watch?v=wTeNX3VRKQQ)
+[![](../../../images/videos/wTeNX3VRKQQ.jpg)](https://www.youtube.com/watch?v=wTeNX3VRKQQ)
 
 Also added a Track Draw-er
 
-[![Video](../../../images/videos/MKvsNJ629WM.jpg)](https://www.youtube.com/watch?v=MKvsNJ629WM)
+[![](../../../images/videos/MKvsNJ629WM.jpg)](https://www.youtube.com/watch?v=MKvsNJ629WM)
 
 * * *
 
 In April 2022, made the first trailer for the game. (Using [Shotcut](https://shotcut.org/))
 
-[![Video](../../../images/videos/bPrfHsL9NIQ.jpg)](https://www.youtube.com/watch?v=bPrfHsL9NIQ)
+[![](../../../images/videos/bPrfHsL9NIQ.jpg)](https://www.youtube.com/watch?v=bPrfHsL9NIQ)
 
 * * *
 
@@ -165,19 +165,19 @@ In April 2022, made the first trailer for the game. (Using [Shotcut](https://sho
 
 and then Mod Support was added
 
-[![Video](../../../images/videos/NnvMgWjAJ0Y.jpg)](https://www.youtube.com/watch?v=NnvMgWjAJ0Y)
+[![](../../../images/videos/NnvMgWjAJ0Y.jpg)](https://www.youtube.com/watch?v=NnvMgWjAJ0Y)
 
 By this time the game was available as Open Beta in [Google Play Store](https://play.google.com/store/apps/details?id=com.aeonax.racers) and Early access in [Itch.io](http://Itch.io) (Itchio is like [Valve](https://en.wikipedia.org/wiki/Valve_Corporation)'s [Steam](https://en.wikipedia.org/wiki/Steam_(service)), but without an entry fee)
 
 Many people said by this time that game felt slow for a racing game. One of the players created a (uncontrollably) fast spaceship, using the spaceship creator as seen below:
 
-[![Video](../../../images/videos/78h9DZyaBl8.jpg)](https://www.youtube.com/watch?v=78h9DZyaBl8)
+[![](../../../images/videos/78h9DZyaBl8.jpg)](https://www.youtube.com/watch?v=78h9DZyaBl8)
 
 8 months after the start of the development, real-time multiplayer was added. I used reliable UDP library known as [LiteNetLib.](https://github.com/RevenantX/LiteNetLib) To save on server resources/cost, only 1 track+spaceship combination is available for real-time racing, as "Race of the Day" (changed weekly or bi-weekly, because why not), Everyone joins the same multiplayer session.
 
 Skip the below video to 8m:14s to see it in action.
 
-[![Video](../../../images/videos/HCnqrg2mZ8s.jpg)](https://www.youtube.com/watch?v=HCnqrg2mZ8s)
+[![](../../../images/videos/HCnqrg2mZ8s.jpg)](https://www.youtube.com/watch?v=HCnqrg2mZ8s)
 
 * * *
 
@@ -215,7 +215,7 @@ To gather feedback from non-friends, I started peddling the game to twitch strea
 
 Shared 1K Replay Video on Trackmania Reddit Sub
 
-[![Video](../../../images/videos/5qVDyiuJ4uM.jpg)](https://www.youtube.com/watch?v=5qVDyiuJ4uM)
+[![](../../../images/videos/5qVDyiuJ4uM.jpg)](https://www.youtube.com/watch?v=5qVDyiuJ4uM)
 
 Attracted attention of few pro-players from there, They still play the game.
 
@@ -241,11 +241,11 @@ Around 10th September 2022, the game got 600th player's registration.
 
 Then development slowed down for few weeks. And suddenly YouTube suggested me this.
 
-[![Video](../../../images/videos/Dw3BZ6O_8LY.jpg)](https://www.youtube.com/watch?v=Dw3BZ6O_8LY)
+[![](../../../images/videos/Dw3BZ6O_8LY.jpg)](https://www.youtube.com/watch?v=Dw3BZ6O_8LY)
 
 Went down the rabbit hole and made an OpenAI Gym environment for the game.
 
-[![Video](../../../images/videos/QeKrhXZSOCw.jpg)](https://www.youtube.com/watch?v=QeKrhXZSOCw)
+[![](../../../images/videos/QeKrhXZSOCw.jpg)](https://www.youtube.com/watch?v=QeKrhXZSOCw)
 
 Note: No AI was trained during the making of this video. I lack hardware capable of training any AI.
 
@@ -257,7 +257,7 @@ Went back to working on the fun part of the game.
 
 Created the iconic [A-01 Race track](https://www.youtube.com/playlist?list=PLpCJO5OcPMKNbMNG-B2gXgU2v3rAFJW1U) in my game.
 
-[![Video](../../../images/videos/qoIWjOffPrU.jpg)](https://www.youtube.com/watch?v=qoIWjOffPrU)
+[![](../../../images/videos/qoIWjOffPrU.jpg)](https://www.youtube.com/watch?v=qoIWjOffPrU)
 
 * * *
 
@@ -281,7 +281,7 @@ Now that I was approaching almost an year of development (Xmas 2022), I started 
 
 Very soon an updated trailer was created using [Kdenlive](https://kdenlive.org/en/).
 
-[![Video](../../../images/videos/73iEXYpYHJ0.jpg)](https://www.youtube.com/watch?v=73iEXYpYHJ0)
+[![](../../../images/videos/73iEXYpYHJ0.jpg)](https://www.youtube.com/watch?v=73iEXYpYHJ0)
 
 * * *
 
@@ -291,7 +291,7 @@ https://studios.aeonax.com/racers/
 
 Created an [Among Us](https://en.wikipedia.org/wiki/Among_Us) inspired track (on player request)
 
-[![Video](../../../images/videos/cvHJ08XTI3k.jpg)](https://www.youtube.com/watch?v=cvHJ08XTI3k)
+[![](../../../images/videos/cvHJ08XTI3k.jpg)](https://www.youtube.com/watch?v=cvHJ08XTI3k)
   
 
 And started a multi-month long UI overhaul project.
@@ -302,7 +302,7 @@ https://aeonax.itch.io/racers/devlog/520505/bundle-123-for-androidwindows-x64-ui
 
 In March 2023, the a track from the game was part of Mobile Speedrunning Competition'23 Round 3. Video below shows everyone's attempts on the same track.
 
-[![Video](../../../images/videos/l5ZO5tDE39k.jpg)](https://www.youtube.com/watch?v=l5ZO5tDE39k)
+[![](../../../images/videos/l5ZO5tDE39k.jpg)](https://www.youtube.com/watch?v=l5ZO5tDE39k)
 
 In July 2023, finished the entire UI overhaul,
 
@@ -363,7 +363,7 @@ The game runs on Windows PC and Xbox, Linux, MacOS, iOS (iPhones and iPads) and 
 
 Around the same time I created the current trailer of the game in blender.
 
-[![Video](../../../images/videos/uOooOg8rD1s.jpg)](https://www.youtube.com/watch?v=uOooOg8rD1s)
+[![](../../../images/videos/uOooOg8rD1s.jpg)](https://www.youtube.com/watch?v=uOooOg8rD1s)
 
 Post release continued on fixing bugs and adding few features.
 

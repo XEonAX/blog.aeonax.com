@@ -57,9 +57,9 @@ export function rehypeVideo() {
         (child) => child.type === 'element' && child.tagName === 'img',
       );
       if (authoredPoster) {
-        const caption =
-          (authoredPoster.properties?.title ?? authoredPoster.properties?.alt ?? '').trim() ||
-          textOf(link).trim();
+        const rawCaption =
+          (authoredPoster.properties?.title ?? authoredPoster.properties?.alt ?? '').trim();
+        const caption = rawCaption && rawCaption.toLowerCase() !== 'video' ? rawCaption : '';
         authoredPoster.properties = { ...authoredPoster.properties };
         delete authoredPoster.properties.title;
         if (!authoredPoster.properties.alt) authoredPoster.properties.alt = '';

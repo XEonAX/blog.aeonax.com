@@ -1,11 +1,13 @@
 ---
 title: Frolicking around with LLM assisted creation
-description: An year, a quarter, a month, and a day after my previous linkedin post, here we are again looking at another post.
+description: A year of building with LLMs, and the unease of not knowing your own codebase.
 slug: frolicking-around-llm-assisted-creation
 pubDate: 2026-05-01T08:34:36+05:30
 cover: ./cover.png
 coverAlt: A cheerful robot leaping out of a laptop, trailing floating documents and images
 ---
+
+![A robot leaping out of a laptop, trailing documents and images](./cover.png)
 
 An year, a quarter, a month, and a day after my previous linkedin post, here we are again looking at another post.
 

@@ -1,11 +1,13 @@
 ---
 title: 2024, A Year in Review
-description: Lots of stuff happened this year, many first time experiences, many achievements.
+description: Work, campus drives, three side projects, and a game still running.
 slug: 2024-year-review
 pubDate: 2024-12-31T17:38:09+05:30
 cover: ./cover.png
 coverAlt: "2024 in outline type over a pale hexagon pattern, captioned A Year in Review"
 ---
+
+![2024 in outline type over a pale hexagon pattern](./cover.png)
 
 Lots of stuff happened this year, many first time experiences, many achievements.
 

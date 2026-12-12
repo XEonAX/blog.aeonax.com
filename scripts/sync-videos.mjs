@@ -100,7 +100,7 @@ for (const file of files) {
 
     const escaped = parsed.title.replace(/"/g, "'");
     const caption = escaped ? ` "${escaped}"` : '';
-    const alt = escaped || 'Video';
+    const alt = escaped;
     lines[index] = `[![${alt}](${RELATIVE}/${id}.jpg${caption})](${parsed.url})`;
     touched = true;
   }
